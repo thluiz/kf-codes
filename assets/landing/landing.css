@@ -20,7 +20,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .prosa > :last-child { margin-bottom: 0; }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 :focus-visible { outline: 3px solid var(--vermelho); outline-offset: 4px; }
-.vingtsun :focus-visible, .linhagem :focus-visible, .contacto :focus-visible, .rodape :focus-visible { outline-color: #fff; }
+.vingtsun :focus-visible, .linhagem :focus-visible, .contacto :focus-visible { outline-color: #fff; }
 .han { font-family: "WenKai", "Kaiti TC", "STKaiti", "DFKai-SB", "Noto Serif TC", serif; }
 p .han { font-size: 1.06em; line-height: 1; white-space: nowrap; }
 dl, dd, ol, ul, figure { margin: 0; padding: 0; }
@@ -195,10 +195,6 @@ dt { color: var(--suave); }
 .contacto dl > div { display: grid; grid-template-columns: 7em 1fr; align-items: baseline; padding: 17px 0; border-top: 1px solid var(--noite-fio); }
 .contacto dl > div:last-child { border-bottom: 1px solid var(--noite-fio); }
 .botao-inativo { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; min-height: 56px; margin: 10px 0 0; padding: 8px 22px; border: 1px solid #8d8076; border-radius: 3px; }
-.rodape { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding: 22px var(--largo) 30px; background: var(--noite); color: var(--noite-suave); font-size: 1.05rem; }
-.rodape > span { display: flex; align-items: center; min-height: 44px; }
-.rodape nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
-.rodape a { display: flex; align-items: center; min-height: 44px; }
 
 @media (max-width: 1080px) {
   .nav-larga, .topo > .linguas { display: none; }

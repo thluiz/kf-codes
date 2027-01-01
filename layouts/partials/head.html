@@ -40,5 +40,5 @@
   })();
 </script>
 {{ partial "fontes.html" . }}
-{{ $css := slice (resources.Get "css/tokens.css") (resources.Get "css/main.css") (resources.Get "css/syntax.css") | resources.Concat "css/main.css" | resources.Minify | resources.Fingerprint }}
+{{ $css := slice (resources.Get "css/tokens.css") (resources.Get "css/main.css") (resources.Get "css/rodape.css") (resources.Get "css/syntax.css") | resources.Concat "css/main.css" | resources.Minify | resources.Fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">

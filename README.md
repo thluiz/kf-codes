@@ -70,6 +70,10 @@ python scripts/landing.py check  # checks only (exit 1)
 
 Stroke data for 功夫 is in `data/tracos.json`. Third-party licenses and photo credits: `assets/landing/licencas.txt`.
 
+### Footer and the Instituto Julio Camacho emblem
+
+The landing and the blog share one footer: `layouts/partials/footer.html`, styled by `assets/css/rodape.css`, which both stylesheets include. It opens with the Instituto's emblem. `assets/images/instituto-julio-camacho.png` is the original file, kept in the repo; the build only resizes it. The sentence under it and the link come from `abertura.discreta` and `familia.instituto.ligacao` in `data/landing/<lang>.yaml`.
+
 ### Posts that come from Silva
 
 Most articles are republished from Silva, which is their source: 8 in `pt/kungfu`, 5 in `pt/codigos`, 2 in `en/codes`. Each one carries `canonicalURL` (pointing at `silva.thluiz.com/posts/<slug>/`), `silvaeSlug` and `silvaeCommit` (the last Silva commit that touched that post when it was imported). Slugs match Silva's.

@@ -5,10 +5,9 @@
 {{- $c := hugo.Data.landing.comum -}}
 {{- $ui := $d.ui -}}
 {{- $fonteHan := resources.Get "landing/fontes/wenkai-tc.woff2" | fingerprint -}}
-{{- $css := slice (resources.Get "css/tokens.css") (resources.Get "landing/landing.css") | resources.Concat "landing/landing.css" | minify | fingerprint -}}
+{{- $css := slice (resources.Get "css/tokens.css") (resources.Get "css/rodape.css") (resources.Get "landing/landing.css") | resources.Concat "landing/landing.css" | minify | fingerprint -}}
 {{- $js := resources.Get "landing/landing.js" | minify | fingerprint -}}
 {{- $og := resources.Get (printf "landing/partilha.%s.jpg" $l) -}}
-{{- $lic := resources.Get "landing/licencas.txt" -}}
 {{- $wa := printf "https://wa.me/%s?text=%s" $c.contacto.whatsapp (replace (urlquery $d.contacto.mensagem) "+" "%20") -}}
 <!doctype html>
 <html lang="{{ $d.lingua.html }}">
@@ -216,9 +215,6 @@
 {{ end }}
 </main>
 
-<footer class="rodape">
-  <span>&copy; Thiago Silva {{ now.Year }}</span>
-  <nav aria-label="{{ $ui.rodape }}"><a href="/blog/">Blog</a>{{ range site.Sections }}{{ if ne .Section "blog" }}{{ if in site.Params.mainSections .Section }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}{{ end }}<a href="{{ $lic.RelPermalink }}">{{ $ui.licencas }}</a></nav>
-</footer>
+{{ partial "footer.html" . }}
 </body>
 </html>

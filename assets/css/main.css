@@ -180,19 +180,9 @@ h1, h2, h3, p, ul, ol { margin: 0; }
 #site__search .pagefind-ui__result-link:hover { color: var(--color-link); }
 #site__search mark { color: var(--color-quote); background-color: transparent; font-weight: 600; }
 
-/* ---------- Footer: escuro, como na landing, nos dois modos ---------- */
-.site-footer {
-  margin-top: clamp(64px, 9vw, 128px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px;
-  padding: 22px var(--largo) 30px; background: var(--noite); color: var(--noite-suave); font-size: 1.05rem;
-}
+/* ---------- Footer: o mesmo da landing, em css/rodape.css ---------- */
+.site-footer { margin-top: clamp(64px, 9vw, 128px); }
 main { flex-grow: 1; }
-:root[data-theme="dark"] .site-footer { border-top: 1px solid var(--color-rule); }
-.footer-nav { display: flex; flex-wrap: wrap; column-gap: 24px; order: 2; }
-.footer-nav a, .footer-line a { display: inline-flex; align-items: center; min-height: 44px; }
-.site-footer a:hover { color: var(--noite-texto); }
-.site-footer :focus-visible { outline-color: var(--noite-texto); }
-.footer-line { display: flex; align-items: center; flex-wrap: wrap; gap: 0 0.5rem; }
-.footer-line .mcys { color: var(--vermelho-claro); }
 
 /* ---------- Home ---------- */
 .silva-home > p:first-child { font-size: clamp(2rem, 4.4vw, 3.3rem); line-height: 1.08; letter-spacing: -0.02em; max-width: 17em; text-wrap: balance; }

@@ -1,19 +1,31 @@
+{{- /* Rodapé único: landing e blog, nas três línguas. Estilo em assets/css/rodape.css.
+      Abre com o emblema do Instituto; a frase e a ligação são as da landing (data/landing/<língua>.yaml). */ -}}
+{{- $d := index hugo.Data.landing site.Language.Lang -}}
+{{- $inst := $d.familia.instituto.ligacao -}}
+{{- $logo := resources.Get "images/instituto-julio-camacho.png" -}}
+{{- $set := slice -}}
+{{- range slice 220 440 $logo.Width -}}{{- $r := $logo.Resize (printf "%dx webp q92 drawing" .) -}}{{- $set = $set | append (printf "%s %dw" $r.RelPermalink .) -}}{{- end -}}
+{{- $src := $logo.Resize "440x webp q92 drawing" -}}
 <footer class="site-footer">
-  <nav class="footer-nav" aria-label="Footer">
-    {{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
-  </nav>
+  <div class="footer-topo">
+    <div class="footer-instituto">
+      <a class="footer-logo" href="{{ $inst.href }}"><img src="{{ $src.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="(max-width: 860px) 160px, 220px" width="220" height="220" alt="{{ $inst.nome }}" loading="lazy" decoding="async"></a>
+      <p>{{ $d.abertura.discreta }}</p>
+    </div>
+    <nav class="footer-nav" aria-label="{{ $d.ui.rodape }}">
+      {{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
+      {{ with resources.Get "landing/licencas.txt" }}<a href="{{ .RelPermalink }}">{{ $d.ui.licencas }}</a>{{ end }}
+    </nav>
+  </div>
   <div class="footer-line">
     <span>&copy; {{ site.Params.author.name | default "Thiago Silva" }} {{ now.Year }}</span>
     <span>·</span>
-    {{ with site.GetPage "about" }}<a class="underline" href="{{ .RelPermalink }}">{{ site.Title }}</a>{{ else }}<span>{{ site.Title }}</span>{{ end }}
+    {{ with site.GetPage "about" }}<a href="{{ .RelPermalink }}">{{ site.Title }}</a>{{ else }}<span>{{ site.Title }}</span>{{ end }}
     <span>·</span>
-    <a href="https://scholion.thluiz.com/notes/moy-chi-yau-si/" target="_blank" rel="noreferrer"><span class="underline mcys">知友士</span></a>
+    <a class="mcys" href="https://scholion.thluiz.com/notes/moy-chi-yau-si/" target="_blank" rel="noreferrer">知友士</a>
     <span>·</span>
-    <a class="underline" href="https://silva.thluiz.com/" target="_blank" rel="noreferrer">Silva</a>
+    <a href="https://silva.thluiz.com/" target="_blank" rel="noreferrer">Silva</a>
     <span>·</span>
-    <a href="https://github.com/thluiz" target="_blank" rel="noreferrer" title="GitHub">
-      {{ partial "icon.html" "github" }}
-      <span class="sr-only">GitHub</span>
-    </a>
+    <a href="https://github.com/thluiz" target="_blank" rel="noreferrer" title="GitHub" aria-label="GitHub">{{ partial "icon.html" "github" }}</a>
   </div>
 </footer>

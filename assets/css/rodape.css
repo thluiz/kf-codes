@@ -1,0 +1,22 @@
+/* Rodapé da landing e do blog: escuro nos dois, também com o tema claro. HTML em partials/footer.html. */
+.site-footer { padding: clamp(48px, 5vw, 76px) var(--largo) 30px; background: var(--noite); color: var(--noite-suave); border-top: 1px solid var(--noite-fio); font-size: 1.05rem; line-height: 1.5; }
+.site-footer a:hover { color: var(--noite-texto); }
+.site-footer :focus-visible { outline-color: var(--noite-texto); }
+.footer-topo { display: flex; justify-content: space-between; align-items: flex-start; gap: 40px clamp(40px, 8vw, 140px); }
+.footer-logo { display: block; width: fit-content; border-radius: 50%; }
+.footer-logo img { display: block; width: 220px; height: auto; }
+.footer-instituto p { max-width: 21em; margin: 26px 0 0; text-wrap: balance; }
+/* Duas colunas, lidas de cima para baixo */
+.footer-nav { columns: 2; column-gap: clamp(40px, 5vw, 88px); }
+.footer-nav a { display: flex; align-items: center; min-height: 44px; break-inside: avoid; }
+.footer-line { display: flex; align-items: center; flex-wrap: wrap; gap: 0 .5rem; margin-top: clamp(36px, 4vw, 56px); padding-top: 16px; border-top: 1px solid var(--noite-fio); }
+.footer-line a { display: inline-flex; align-items: center; min-height: 44px; }
+.footer-line .mcys { color: var(--vermelho-claro); font-family: "Songti TC", "Noto Serif CJK TC", "Noto Serif TC", "PMingLiU", "SimSun", serif; }
+.footer-line .icon { width: 1.25rem; height: 1.25rem; }
+@media (max-width: 860px) {
+  .footer-logo img { width: 160px; }
+}
+@media (max-width: 640px) {
+  .footer-topo { flex-direction: column; }
+  .footer-nav { width: 100%; }
+}

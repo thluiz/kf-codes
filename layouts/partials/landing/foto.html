@@ -5,4 +5,11 @@
 {{- range $larguras -}}{{- $r := $img.Resize (printf "%dx webp q78" .) -}}{{- $set = $set | append (printf "%s %dw" $r.RelPermalink .) -}}{{- end -}}
 {{- $full := $img.Resize (printf "%dx webp q80" $img.Width) -}}
 {{- $set = $set | append (printf "%s %dw" $full.RelPermalink $img.Width) -}}
-<img src="{{ $full.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="{{ .sizes }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .foto.alt }}" loading="lazy" decoding="async">
+{{- /* estreita (opcional): outro enquadramento, até 860px de largura */ -}}
+{{- with .estreita -}}
+{{- $e := resources.Get (printf "landing/fotos/%s" .) -}}
+{{- $s := slice -}}
+{{- range slice 480 800 $e.Width -}}{{- $r := $e.Resize (printf "%dx webp q78" .) -}}{{- $s = $s | append (printf "%s %dw" $r.RelPermalink .) -}}{{- end -}}
+<picture><source media="(max-width: 860px)" srcset="{{ delimit $s ", " }}" sizes="{{ $.sizes }}" width="{{ $e.Width }}" height="{{ $e.Height }}">
+{{- end -}}
+<img src="{{ $full.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="{{ .sizes }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .foto.alt }}" loading="lazy" decoding="async">{{ if .estreita }}</picture>{{ end }}

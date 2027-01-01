@@ -1,0 +1,7 @@
+{{- /* Faixa a toda a largura, com outro enquadramento até 860px. Nunca amplia: o srcset acaba na largura do ficheiro */ -}}
+{{- $img := resources.Get (printf "landing/fotos/%s" .ficheiro) -}}
+{{- $e := resources.Get (printf "landing/fotos/%s" .estreita) -}}
+{{- $set := slice -}}
+{{- range slice 1000 $img.Width -}}{{- $set = $set | append (printf "%s %dw" ($img.Resize (printf "%dx webp q84" .)).RelPermalink .) -}}{{- end -}}
+{{- $full := $img.Resize (printf "%dx webp q84" $img.Width) -}}
+<picture><source media="(max-width: 860px)" srcset="{{ ($e.Resize (printf "%dx webp q84" $e.Width)).RelPermalink }}" width="{{ $e.Width }}" height="{{ $e.Height }}"><img src="{{ $full.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="100vw" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .foto.alt }}" loading="lazy" decoding="async"></picture>

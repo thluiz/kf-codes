@@ -64,7 +64,6 @@ figcaption { margin-top: 10px; font-size: .97rem; line-height: 1.4; color: var(-
 .moldura img { width: 100%; }
 .moldura img, .foto img, .campo-imagem img { filter: saturate(.78) sepia(.1) contrast(.97); }
 .item h3 + .moldura { margin-top: clamp(20px, 2vw, 30px); }
-.locais .moldura { align-self: start; }
 
 /* Abertura */
 .abertura { display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr); align-items: center; gap: clamp(24px, 4vw, 72px); min-height: max(600px, calc(100svh - 68px)); padding: 12px var(--largo) 28px; }
@@ -122,6 +121,10 @@ figcaption { margin-top: 10px; font-size: .97rem; line-height: 1.4; color: var(-
 .campo-imagem img { width: 100%; height: clamp(300px, 46vw, 720px); object-fit: cover; object-position: 40% 60%; }
 .campo-imagem .tinta { position: absolute; height: 92%; top: 2%; right: max(2vw, (100vw - 1400px) / 2); }
 .campo figcaption { padding-inline: var(--largo); }
+/* Mentorias: a foto é um ecrã com código, por isso leva a coluna larga e fica parada */
+.mentorias { grid-template-rows: auto 1fr; }
+.mentorias h3 + .moldura { grid-area: 1 / 2 / span 2; align-self: start; margin-top: .5em; }
+.moldura picture { display: block; }
 .detalhes { margin-top: 1.9em; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 24px clamp(24px, 3.4vw, 52px); }
 .detalhes dt { margin-bottom: .25em; font-size: 1.35rem; line-height: 1.25; color: var(--vermelho); }
 .item .prosa:has(.detalhes) { max-width: none; }
@@ -164,6 +167,10 @@ figcaption { margin-top: 10px; font-size: .97rem; line-height: 1.4; color: var(-
 
 /* O espaço */
 .espaco { padding: 0 var(--largo) var(--seccao); }
+/* O Douro: faixa a toda a largura, com o filtro comum e a altura do próprio recorte */
+.panorama { margin: 0 calc(var(--largo) * -1) clamp(48px, 6vw, 88px); }
+.panorama img { width: 100%; height: auto; max-height: 640px; object-fit: cover; filter: saturate(.78) sepia(.1) contrast(.97); }
+.panorama figcaption { padding-inline: var(--largo); }
 .espaco h2 { margin-bottom: .7em; }
 /* Uma linha por local: quem só tem nome ocupa uma linha curta, sem deixar uma coluna vazia */
 .locais li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr) minmax(0, 1.35fr); gap: 10px clamp(24px, 4vw, 64px); align-items: baseline; padding: clamp(22px, 2.6vw, 38px) 0; border-top: 1px solid var(--tinta); }
@@ -206,6 +213,7 @@ dt { color: var(--suave); }
   .abertura h1 { font-size: clamp(1.9rem, 8.1vw, 3rem); }
   .apoio { margin-top: 1em; }
   .ideia-corpo, .item, .vingtsun, .familia-nome, .instituto, .textos li a, .locais li, .contacto, .detalhes { grid-template-columns: minmax(0, 1fr); }
+  .mentorias h3 + .moldura { grid-area: auto; margin-top: 0; }
   .palco { width: 100%; max-width: 520px; justify-self: center; }
   .com-passos .palco { top: 60px; z-index: 2; max-width: none; background: linear-gradient(var(--papel) 92%, transparent); }
   .com-passos .passo { padding-block: 9svh; }
@@ -218,8 +226,8 @@ dt { color: var(--suave); }
   .antiga .marca-geracao { width: 76px; margin: 0; }
   .transmissao { flex-direction: column; gap: 28px; }
   .transmissao figure { flex: none; }
-  .transmissao figure:nth-child(2) { display: flex; align-items: flex-end; gap: 16px; }
-  .transmissao figure:nth-child(2) img { width: 60vw; }
+  .transmissao figure:nth-child(even) { display: flex; align-items: flex-end; gap: 16px; }
+  .transmissao figure:nth-child(even) img { width: 60vw; }
   .marca-geracao { margin: 0; }
   .numero { font-size: 2.6rem; }
 }
@@ -234,6 +242,7 @@ dt { color: var(--suave); }
   .js .linhagem li.carimbado p { opacity: 1; transition: opacity .6s; transition-delay: calc(var(--i) * .19s + .2s); }
   @supports (animation-timeline: view()) {
     .vingtsun img, .moldura img { animation: aproxima linear both; animation-timeline: view(); }
+    .mentorias .moldura img { animation: none; }
     .campo-imagem img { animation: desliza linear both; animation-timeline: view(); }
   }
 }

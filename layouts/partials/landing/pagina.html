@@ -115,7 +115,9 @@
   {{ end }}
 
   {{ with $d.atividades.mentorias }}
-  <article class="item"><h3>{{ .titulo }}</h3><div class="prosa">{{ range .paragrafos }}<p>{{ partial "landing/t.html" . }}</p>{{ end }}</div></article>
+  <article class="item mentorias"><h3>{{ .titulo }}</h3>
+    <div class="moldura">{{ partial "landing/foto.html" (dict "foto" .foto "ficheiro" $c.fotos.mentorias "estreita" $c.fotos.mentorias_estreita "sizes" "(max-width: 860px) 92vw, (max-width: 1540px) 56vw, 830px") }}</div>
+    <div class="prosa">{{ range .paragrafos }}<p>{{ partial "landing/t.html" . }}</p>{{ end }}</div></article>
   {{ end }}
 </section>
 
@@ -175,6 +177,7 @@
 
 {{ with $d.espaco }}
 <section class="espaco" id="{{ $d.ids.espaco }}" aria-labelledby="espaco-t">
+  <figure class="panorama">{{ partial "landing/panorama.html" (dict "foto" .foto "ficheiro" $c.fotos.espaco "estreita" $c.fotos.espaco_estreita) }}{{ partial "landing/legenda.html" .foto }}</figure>
   <h2 id="espaco-t">{{ .titulo }}</h2>
   <ul class="locais">
     {{ $e := . }}{{ range $c.locais }}{{ $t := index $e .id }}
@@ -188,7 +191,6 @@
         <p>{{ .paragrafo }}</p>
         <p><a class="ligacao" href="{{ .ligacao.href }}">{{ .ligacao.nome }}</a></p>
       </div>{{ end }}
-      {{ with .foto }}<div class="moldura">{{ partial "landing/foto.html" (dict "foto" $e.foto_porto "ficheiro" . "sizes" "(max-width: 860px) 92vw, 30vw") }}</div>{{ end }}
     </li>
     {{ end }}
   </ul>

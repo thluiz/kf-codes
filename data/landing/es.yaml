@@ -66,7 +66,7 @@ atividades:
     foto: { alt: "Campo de tierra roja arada, con surcos en curva", legenda: "Tierra arada en Avaré, São Paulo. Foto de José Reynaldo da Fonseca," }
   consultoria:
     titulo: "Consultoría filosófica"
-    foto: { alt: "Cuatro personas sentadas alrededor de una mesa, con tazas" }
+    foto: { alt: "Tres personas sentadas en una terraza, alrededor de una mesa de café" }
     paragrafos:
       - "Conversaciones para examinar una cuestión concreta: una decisión, un conflicto entre valores, una palabra que se usa todos los días sin saber bien qué quiere decir. La decisión queda siempre en manos de quien trae la cuestión."
       - "La consultoría filosófica no es psicoterapia ni un servicio de salud, y no los sustituye."
@@ -75,6 +75,7 @@ atividades:
       - { termo: "Cómo se desarrolla", texto: "Las sesiones duran una hora o más. Se empieza por la cuestión tal como llega. Después se examinan las palabras usadas, lo que se está dando por cierto y las consecuencias de cada camino. Al final, se ve si hay razón para concertar otra sesión." }
   mentorias:
     titulo: "Mentorías"
+    foto: { alt: "Sesión de mentoría en línea, con código en la pantalla y dos personas en videollamada" }
     paragrafos:
       - "Acompañamiento a lo largo del tiempo, con objetivos acordados al principio y revisados por el camino. Puede partir de la práctica de Kung Fu, de la carrera profesional o del trabajo con software, temas que también pasan por el blog."
       - "Entre un encuentro y el siguiente hay trabajo por hacer, y sobre él se conversa. Quien trae una cuestión aislada puede empezar por la consultoría."
@@ -100,6 +101,7 @@ familia:
       ipman-moyyat: { alt: "Ip Man y Moy Yat practicando juntos, foto antigua", legenda: "Ip Man y Moy Yat" }
       moyyat-imamura: { alt: "Moy Yat sentado y Leo Imamura de pie a su lado", legenda: "Moy Yat y Leo Imamura" }
       imamura-camacho: { alt: "Julio Camacho y Leo Imamura practicando juntos", legenda: "Leo Imamura y Julio Camacho" }
+      camacho-silva: { alt: "Julio Camacho sentado y Thiago Silva de pie a su lado, con la placa de la familia", legenda: "Julio Camacho y Thiago Silva" }
   instituto:
     titulo: "El Instituto Julio Camacho"
     paragrafos:
@@ -126,12 +128,12 @@ espaco:
     paragrafo: "El espacio está junto al Atelier Thilia, dedicado al arte y a proyectos botánicos: terrarios, kokedamas, biojoyas, jardines verticales y plantas preservadas."
     ligacao: { nome: "Conocer el Atelier Thilia", href: "https://thilia.pt" }
   # Texto alternativo: descreve a cena, sem nomes.
-  foto_porto: { alt: "Dos personas de pie en una sala, con una pared de musgo al fondo" }
+  foto: { alt: "Vista del río Duero entre laderas verdes y casas, con un puente en arco al fondo", legenda: "El Duero, en Oporto. Foto de Thiago Silva" }
 
 contacto:
   titulo: "Concertar una conversación"
   paragrafo: "Escríbenos y dinos qué buscas: clases de Ving Tsun, estudio, consultoría filosófica o mentoría. Después concertamos una conversación."
-  foto: { alt: "Tres personas sentadas en una terraza, alrededor de una mesa de café" }
+  foto: { alt: "Dos personas, una al lado de la otra, sonriendo, con un panel de musgo y un cuadro de sellos al fondo" }
   botao: "Concertar una conversación"
   botaoNome: "Concertar una conversación (abre WhatsApp)"   # para leitores de ecrã; começa pelo texto visível
   mensagem: "Hola. Me gustaría concertar una conversación sobre: "

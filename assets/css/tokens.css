@@ -1,0 +1,10 @@
+/* Cores e letras partilhadas pela landing (landing/landing.css) e pelo blog (main.css).
+   As fontes são declaradas em partials/fontes.html. */
+:root {
+  --papel: #f4f1ea; --papel-claro: #fbf9f5; --papel-escuro: #e7e1d5;
+  --tinta: #16110e; --suave: #5d534c; --fio: #cfc7ba;
+  --vermelho: #a81418; --vermelho-escuro: #7f0d11; --vermelho-claro: #ff8f83;
+  --noite: #15100d; --noite-clara: #1f1814; --noite-media: #2c231d;
+  --noite-texto: #f6f0e8; --noite-suave: #c9bdb2; --noite-fio: #594d44;
+  --serifa: "Newsreader", "Iowan Old Style", Georgia, serif;
+}

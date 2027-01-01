@@ -1,0 +1,19 @@
+{{/* Página Sobre: foto e apresentação lado a lado. O texto está em content/<língua>/about/index.md, dividido por <!-- bloco --> */}}
+{{ define "main" }}
+{{ $b := split .Content "<!-- bloco -->" }}
+<article class="sobre">
+  <div class="sobre-topo">
+  {{ with .Resources.Get .Params.foto }}
+  {{ $p := .Resize "560x webp q80" }}{{ $m := .Resize "840x webp q80" }}{{ $g := .Resize (printf "%dx webp q82" .Width) }}
+  <div class="sobre-foto"><img src="{{ $g.RelPermalink }}" srcset="{{ $p.RelPermalink }} 560w, {{ $m.RelPermalink }} 840w, {{ $g.RelPermalink }} {{ .Width }}w" sizes="(max-width: 800px) 92vw, 52vw" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $.Params.fotoAlt }}" fetchpriority="high"></div>
+  {{ end }}
+  <div class="sobre-abertura">
+    <h1 class="title">{{ .Title }}</h1>
+    <div class="prose">{{ index $b 0 | safeHTML }}</div>
+  </div>
+  </div>
+  {{ range $i, $t := after 1 $b }}
+  <div class="prose sobre-{{ index (slice "colunas" "junta" "fecho") (math.Min $i 2 | int) }}">{{ $t | safeHTML }}</div>
+  {{ end }}
+</article>
+{{ end }}

@@ -1,0 +1,222 @@
+{{- /* Landing do espaço Códigos Kung Fu: home nas três línguas. Textos em data/landing/<língua>.yaml, dados comuns em comum.yaml.
+      Documento próprio (não usa baseof): é sempre claro e tem menu próprio. */ -}}
+{{- $l := site.Language.Lang -}}
+{{- $d := index hugo.Data.landing $l -}}
+{{- $c := hugo.Data.landing.comum -}}
+{{- $ui := $d.ui -}}
+{{- $fonteHan := resources.Get "landing/fontes/wenkai-tc.woff2" | fingerprint -}}
+{{- $css := slice (resources.Get "css/tokens.css") (resources.Get "landing/landing.css") | resources.Concat "landing/landing.css" | minify | fingerprint -}}
+{{- $js := resources.Get "landing/landing.js" | minify | fingerprint -}}
+{{- $og := resources.Get (printf "landing/partilha.%s.jpg" $l) -}}
+{{- $lic := resources.Get "landing/licencas.txt" -}}
+{{- $wa := printf "https://wa.me/%s?text=%s" $c.contacto.whatsapp (replace (urlquery $d.contacto.mensagem) "+" "%20") -}}
+<!doctype html>
+<html lang="{{ $d.lingua.html }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $d.meta.titulo }}</title>
+<meta name="description" content="{{ $d.meta.descricao }}">
+<meta name="theme-color" content="#f4f1ea">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="{{ .Permalink }}">
+{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ (index hugo.Data.landing .Language.Lang).lingua.html }}" href="{{ .Permalink }}">
+{{ end -}}
+{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">
+{{ end -}}
+<link rel="icon" href="{{ "images/favicon.png" | absURL }}">
+<meta property="og:title" content="{{ $d.meta.titulo }}">
+<meta property="og:description" content="{{ $d.meta.descricao }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:locale" content="{{ $d.lingua.og }}">
+{{ with $og }}<meta property="og:image" content="{{ .Permalink }}">
+<meta property="og:image:width" content="{{ .Width }}">
+<meta property="og:image:height" content="{{ .Height }}">
+<meta property="og:image:alt" content="{{ $ui.partilha }}">
+<meta name="twitter:card" content="summary_large_image">
+{{ end -}}
+{{ partial "fontes.html" . }}<style>
+@font-face{font-family:"WenKai";src:url("{{ $fonteHan.RelPermalink }}") format("woff2");font-display:swap}
+</style>
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<script>document.documentElement.classList.add("js")</script>
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+<a class="saltar" href="#conteudo">{{ $ui.saltar }}</a>
+
+<header class="topo">
+  <a class="marca" href="{{ .RelPermalink }}" aria-current="page"><img src="{{ "images/seal.png" | relURL }}" alt="" width="94" height="94"><span>{{ site.Title }}</span></a>
+  <nav class="nav-larga" aria-label="{{ $ui.principal }}">{{ range $d.menu }}<a href="{{ .href }}">{{ .nome }}</a>{{ end }}</nav>
+  <nav class="linguas" aria-label="{{ $ui.linguas }}">{{ range hugo.Sites }}{{ if ne .Language.Lang site.Language.Lang }}<a href="{{ .Home.Permalink }}" hreflang="{{ .Language.Locale }}" lang="{{ .Language.Locale }}" title="{{ .Language.Label }}">{{ .Language.Params.displayName }}</a>{{ end }}{{ end }}</nav>
+  <details class="nav-curta"><summary>Menu</summary><nav aria-label="{{ $ui.principal }}">{{ range $d.menu }}<a href="{{ .href }}">{{ .nome }}</a>{{ end }}<span class="linguas">{{ range hugo.Sites }}{{ if ne .Language.Lang site.Language.Lang }}<a href="{{ .Home.Permalink }}" hreflang="{{ .Language.Locale }}" lang="{{ .Language.Locale }}">{{ .Language.Label }}</a>{{ end }}{{ end }}</span></nav></details>
+</header>
+
+<main id="conteudo">
+
+<section class="abertura" aria-labelledby="frase">
+  <div class="abertura-texto">
+    <h1 id="frase">{{ $d.abertura.frase }}</h1>
+    <p class="apoio">{{ $d.abertura.apoio }}</p>
+    <p class="acoes"><a class="botao" href="#{{ $d.ids.contacto }}">{{ $d.abertura.botao }}</a>{{ if $d.textos.lista }}<a class="ligacao" href="#{{ $d.ids.textos }}">{{ $d.abertura.ligacao }}</a>{{ end }}</p>
+    <p class="discreta">{{ $d.abertura.discreta }}</p>
+    <p class="discreta">{{ $d.abertura.aviso }}</p>
+  </div>
+  <div class="rolo" role="img" aria-label="{{ $ui.rolo }}">
+    {{ partial "landing/tinta.html" (dict "c" "功" "modo" "escrever") }}
+    {{ partial "landing/tinta.html" (dict "c" "夫" "modo" "escrever") }}
+    {{ with resources.Get "landing/selos/moy-chi-yau-si.webp" }}<span class="selo selo-assinatura" style="--selo:url({{ .RelPermalink }})"></span>{{ end }}
+  </div>
+</section>
+
+<section class="ideia" id="{{ $d.ids.ideia }}" aria-labelledby="ideia-t">
+  <h2 id="ideia-t">{{ $d.ideia.titulo }}</h2>
+  <div class="ideia-corpo">
+    <div class="palco" aria-hidden="true" data-passo="tudo">
+      <div class="parte parte-trabalho">{{ partial "landing/tinta.html" (dict "c" "功" "n" 3) }}<span>{{ $d.ideia.legendas.trabalho }}</span></div>
+      <div class="parte parte-energia">{{ partial "landing/tinta.html" (dict "c" "功" "de" 3) }}<span>{{ $d.ideia.legendas.energia }}</span></div>
+      <div class="parte parte-pessoa">{{ partial "landing/tinta.html" (dict "c" "夫") }}<span>{{ $d.ideia.legendas.pessoa }}</span></div>
+    </div>
+    <div class="ideia-texto">
+      <p class="passos">{{ range $i, $p := $d.ideia.passos }}<span class="passo" data-passo="{{ add $i 1 }}">{{ partial "landing/t.html" $p }}</span> {{ end }}</p>
+      <div class="prosa">{{ range $d.ideia.paragrafos }}<p>{{ partial "landing/t.html" . }}</p>{{ end }}</div>
+    </div>
+  </div>
+</section>
+
+<section class="atividades" id="{{ $d.ids.atividades }}" aria-labelledby="atividades-t">
+  <h2 id="atividades-t">{{ $d.atividades.titulo }}</h2>
+
+  {{ with $d.atividades.vingtsun }}
+  <article class="vingtsun">
+    <figure class="foto">{{ partial "landing/foto.html" (dict "foto" .foto "ficheiro" $c.fotos.vingtsun "sizes" "(max-width: 860px) 100vw, 60vw") }}{{ partial "landing/legenda.html" .foto }}</figure>
+    <div class="vingtsun-texto"><h3>{{ .titulo }}</h3>{{ range .paragrafos }}<p>{{ partial "landing/t.html" . }}</p>{{ end }}</div>
+  </article>
+  {{ end }}
+
+  {{ with $d.atividades.filosofia }}
+  <article class="filosofia">
+    <div class="item"><h3>{{ .titulo }}</h3><div class="prosa">{{ range .paragrafos }}<p>{{ partial "landing/t.html" . }}</p>{{ end }}</div></div>
+    <figure class="campo">
+      <div class="campo-imagem">{{ partial "landing/foto.html" (dict "foto" .foto "ficheiro" $c.fotos.filosofia "sizes" "100vw") }}{{ partial "landing/tinta.html" (dict "c" "功" "de" 3 "modo" "ao-ver" "classe" "tinta-clara") }}</div>
+      {{ partial "landing/legenda.html" (merge .foto (dict "licenca" $c.licenca_arado)) }}
+    </figure>
+  </article>
+  {{ end }}
+
+  {{ with $d.atividades.consultoria }}
+  <article class="item"><div><h3>{{ .titulo }}</h3><div class="moldura">{{ partial "landing/foto.html" (dict "foto" .foto "ficheiro" $c.fotos.consultoria "sizes" "(max-width: 860px) 92vw, 32vw") }}</div></div>
+    <div class="prosa">{{ range .paragrafos }}<p>{{ partial "landing/t.html" . }}</p>{{ end }}
+      <dl class="detalhes">{{ range .detalhes }}<div><dt>{{ .termo }}</dt><dd>{{ .texto }}</dd></div>{{ end }}</dl>
+    </div>
+  </article>
+  {{ end }}
+
+  {{ with $d.atividades.mentorias }}
+  <article class="item"><h3>{{ .titulo }}</h3><div class="prosa">{{ range .paragrafos }}<p>{{ partial "landing/t.html" . }}</p>{{ end }}</div></article>
+  {{ end }}
+</section>
+
+{{ with $d.familia }}
+<section class="familia" id="{{ $d.ids.familia }}" aria-labelledby="familia-t">
+  <div class="familia-nome">
+    <figure class="placa"><div class="moldura">{{ partial "landing/foto.html" (dict "foto" .foto "ficheiro" $c.fotos.familia "sizes" "(max-width: 860px) 92vw, 42vw") }}</div>{{ partial "landing/legenda.html" .foto }}</figure>
+    <div>
+      <h2 id="familia-t">{{ .titulo }}</h2>
+      <h3>{{ .nome }} <span class="han" lang="zh-Hant">{{ $c.nome_kung_fu }}</span></h3>
+      <div class="prosa">{{ range .paragrafos }}<p>{{ partial "landing/t.html" . }}</p>{{ end }}</div>
+    </div>
+  </div>
+
+  <div class="linhagem">
+    <h3>{{ .linhagem.titulo }}</h3>
+    <ol>
+      {{ $pessoas := .linhagem.pessoas }}
+      {{ range $i, $p := $c.linhagem }}
+      {{ $t := cond (isset $p "nome") $p (index $pessoas ($p.id | default "")) }}
+      <li style="--i:{{ $i }}"{{ if .geracao }} class="antiga"{{ end }}>
+        {{ with .selo }}{{ with resources.Get (printf "landing/selos/%s" .) }}<span class="marca-geracao selo" style="--selo:url({{ .RelPermalink }})" role="img" aria-label="{{ printf $ui.selo $t.nome }}"></span>{{ end }}
+        {{ else with .retrato }}{{ with resources.Get (printf "landing/selos/%s" .) }}<img class="marca-geracao" src="{{ .RelPermalink }}" width="480" height="480" alt="{{ printf $ui.retrato $t.nome }}" loading="lazy" decoding="async">{{ end }}
+        {{ else }}<span class="marca-geracao numero" aria-hidden="true">{{ .geracao }}</span>{{ end }}
+        <p><strong>{{ $t.nome }}</strong>{{ with .geracao }} <span>{{ index $ui.geracoes (sub . 1) }}</span>{{ end }}{{ with $t.resto }}, {{ . }}{{ end }}</p>
+      </li>
+      {{ end }}
+    </ol>
+  </div>
+
+  <div class="transmissao">
+    {{ $fotos := .linhagem.transmissao }}{{ range $c.fotos.transmissao }}{{ $t := index $fotos . }}{{ $nome := printf "%s.jpg" . }}{{ $f := resources.Get (printf "landing/fotos/%s" $nome) }}
+    <figure style="--r:{{ div (float $f.Width) $f.Height }}">{{ partial "landing/foto.html" (dict "foto" $t "ficheiro" $nome "sizes" "(max-width: 860px) 92vw, 42vw") }}{{ partial "landing/legenda.html" $t }}</figure>
+    {{ end }}
+  </div>
+
+  {{ with .instituto }}
+  <div class="instituto">
+    <figure class="foto">{{ partial "landing/foto.html" (dict "foto" .foto "ficheiro" $c.fotos.instituto "sizes" "(max-width: 860px) 92vw, 46vw") }}{{ partial "landing/legenda.html" .foto }}</figure>
+    <div><h3>{{ .titulo }}</h3><div class="prosa">{{ range .paragrafos }}<p>{{ . }}</p>{{ end }}</div><p><a class="ligacao" href="{{ .ligacao.href }}">{{ .ligacao.nome }}</a></p></div>
+  </div>
+  {{ end }}
+</section>
+{{ end }}
+
+{{ if $d.textos.lista }}{{ with $d.textos }}
+<section class="textos" id="{{ $d.ids.textos }}" aria-labelledby="textos-t">
+  <h2 id="textos-t">{{ .titulo }}</h2>
+  <ul>
+    {{ range .lista }}{{ $p := site.GetPage .pagina }}{{ if not $p }}{{ errorf "landing: texto não encontrado: %s" .pagina }}{{ end }}
+    <li><a href="{{ $p.RelPermalink }}"><strong lang="{{ $d.lingua.textos }}">{{ $p.Title }}</strong><span>{{ partial "landing/t.html" .resumo }}</span></a></li>
+    {{ end }}
+  </ul>
+  <p><a class="ligacao" href="{{ .ligacao.href }}">{{ .ligacao.nome }}</a></p>
+</section>
+{{ end }}{{ end }}
+
+{{ with $d.espaco }}
+<section class="espaco" id="{{ $d.ids.espaco }}" aria-labelledby="espaco-t">
+  <h2 id="espaco-t">{{ .titulo }}</h2>
+  <ul class="locais">
+    {{ $e := . }}{{ range $c.locais }}{{ $t := index $e .id }}
+    <li>
+      <h3>{{ .cidade }}</h3>
+      <div>
+        <p class="morada">{{ delimit .linhas "<br>" | safeHTML }}</p>
+        {{ with .mapa }}<p><a class="ligacao" href="{{ . }}" rel="noopener">{{ $e.mapa }}</a></p>{{ end }}
+      </div>
+      {{ with $t }}<div>
+        <p>{{ .paragrafo }}</p>
+        <p><a class="ligacao" href="{{ .ligacao.href }}">{{ .ligacao.nome }}</a></p>
+      </div>{{ end }}
+      {{ with .foto }}<div class="moldura">{{ partial "landing/foto.html" (dict "foto" $e.foto_porto "ficheiro" . "sizes" "(max-width: 860px) 92vw, 30vw") }}</div>{{ end }}
+    </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+
+{{ with $d.contacto }}
+<section class="contacto" id="{{ $d.ids.contacto }}" tabindex="-1" aria-labelledby="contacto-t">
+  <div>
+    <h2 id="contacto-t">{{ .titulo }}</h2>
+    <p>{{ .paragrafo }}</p>
+    <p><a class="botao" href="{{ $wa }}" rel="noopener" aria-label="{{ .botaoNome }}">{{ .botao }}</a></p>
+  </div>
+  <div class="contacto-dados">
+    <div class="moldura">{{ partial "landing/foto.html" (dict "foto" .foto "ficheiro" $c.fotos.contacto "sizes" "(max-width: 860px) 92vw, 38vw") }}</div>
+    <dl>
+      <div><dt>{{ .rotulos.whatsapp }}</dt><dd><a href="{{ $wa }}" rel="noopener">{{ $c.contacto.whatsapp_texto }}</a></dd></div>
+      <div><dt>{{ .rotulos.email }}</dt><dd><a href="mailto:{{ $c.contacto.email }}">{{ $c.contacto.email }}</a></dd></div>
+      <div><dt>{{ .rotulos.horario }}</dt><dd>{{ .horario }}</dd></div>
+    </dl>
+  </div>
+</section>
+{{ end }}
+</main>
+
+<footer class="rodape">
+  <span>&copy; Thiago Silva {{ now.Year }}</span>
+  <nav aria-label="{{ $ui.rodape }}"><a href="/blog/">Blog</a>{{ range site.Sections }}{{ if ne .Section "blog" }}{{ if in site.Params.mainSections .Section }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}{{ end }}<a href="{{ $lic.RelPermalink }}">{{ $ui.licencas }}</a></nav>
+</footer>
+</body>
+</html>

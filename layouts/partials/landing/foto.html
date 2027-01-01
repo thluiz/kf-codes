@@ -1,0 +1,8 @@
+{{- $img := resources.Get (printf "landing/fotos/%s" .ficheiro) -}}
+{{- $larguras := slice -}}
+{{- range slice 480 800 1200 1600 -}}{{- if lt . $img.Width -}}{{- $larguras = $larguras | append . -}}{{- end -}}{{- end -}}
+{{- $set := slice -}}
+{{- range $larguras -}}{{- $r := $img.Resize (printf "%dx webp q78" .) -}}{{- $set = $set | append (printf "%s %dw" $r.RelPermalink .) -}}{{- end -}}
+{{- $full := $img.Resize (printf "%dx webp q80" $img.Width) -}}
+{{- $set = $set | append (printf "%s %dw" $full.RelPermalink $img.Width) -}}
+<img src="{{ $full.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="{{ .sizes }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .foto.alt }}" loading="lazy" decoding="async">

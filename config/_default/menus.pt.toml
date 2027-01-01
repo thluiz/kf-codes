@@ -4,7 +4,12 @@
   weight = 10
 
 [[main]]
-  name = "Kung Fu"
+  name = "Blog"
+  pageRef = "blog"
+  weight = 15
+
+[[main]]
+  name = "Kung\u00a0Fu" # espaço fixo: não parte a linha no menu
   pageRef = "kungfu"
   weight = 20
 

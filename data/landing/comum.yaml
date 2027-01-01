@@ -1,0 +1,45 @@
+# Dados da landing comuns às três línguas. Os textos estão em pt.yaml, en.yaml e es.yaml.
+
+contacto:
+  whatsapp: "351937643301"   # só algarismos, com indicativo
+  whatsapp_texto: "+351 937 643 301"   # como aparece na página
+  email: "portugal@juliocamacho.org"
+
+nome_kung_fu: "梅知友士"
+
+# Ficheiros em assets/landing/fotos
+fotos:
+  vingtsun: "julio-camacho-nova-york.jpg"
+  filosofia: "arado.jpg"
+  consultoria: "mesa.jpg"
+  familia: "placa.jpg"
+  instituto: "thiago-silva-e-julio-camacho.jpg"
+  contacto: "cafe.jpg"
+  transmissao: ["ipman-moyyat", "moyyat-imamura", "imamura-camacho"]   # .jpg; alt e legenda em cada língua
+licenca_arado: { nome: "CC BY 2.5", href: "https://creativecommons.org/licenses/by/2.5/" }
+
+# selo e retrato: ficheiros em assets/landing/selos. Sem nenhum dos dois, mostra-se o número da geração (nunca um selo inventado).
+# Com nome aqui: gerações 1 a 7, mais pequenas. Sem nome: título e texto em linhagem.pessoas de cada língua.
+linhagem:
+  - { nome: "Yim Ving Tsun", geracao: 1, selo: "yim-ving-tsun.webp" }
+  - { nome: "Leung Bok To", geracao: 2, selo: "leung-bok-to.webp" }
+  - { nome: "Wong Wa Bo", geracao: 3, selo: "wong-wa-bo.webp" }
+  - { nome: "Leung Lan Gwai", geracao: 4, selo: "leung-lan-gwai.webp" }
+  - { nome: "Leung Yi Tai", geracao: 5, selo: "leung-yi-tai.webp" }
+  - { nome: "Leung Jaan", geracao: 6, selo: "leung-jaan.webp" }
+  - { nome: "Chan Wah Sun", geracao: 7, selo: "chan-wah-sun.webp" }
+  - { id: "ip-man", selo: "ip-man.webp" }
+  - { id: "moy-yat", retrato: "retrato-moy-yat.webp" }
+  - { id: "leo-imamura", retrato: "retrato-leo-imamura.webp" }
+  - { id: "julio-camacho", retrato: "retrato-julio-camacho.webp" }
+  - { id: "thiago-silva", selo: "moy-chi-yau-si.webp" }
+
+locais:
+  - id: "matosinhos"
+    cidade: "Matosinhos"
+    linhas: ["Atelier Thilia", "Rua Primeiro de\u00a0Dezembro,\u00a0353"]
+    mapa: "https://www.google.com/maps/search/?api=1&query=Rua%20Primeiro%20de%20Dezembro%20353%2C%20Matosinhos%2C%20Portugal"
+  - id: "porto"
+    cidade: "Porto"
+    linhas: ["Cedofeita"]
+    foto: "porto.jpg"

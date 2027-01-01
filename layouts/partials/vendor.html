@@ -11,7 +11,7 @@
         mermaid.initialize({
           startOnLoad: false,
           theme: "base",
-          fontFamily: "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          fontFamily: v("--serifa"),
           themeVariables: {
             darkMode: dark,
             background: v("--color-surface"),
@@ -52,7 +52,7 @@
         Chart.defaults.elements.bar.borderColor = accent;
         Chart.defaults.elements.arc.borderColor = v("--color-surface");
       }
-      Chart.defaults.font.family = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace";
+      Chart.defaults.font.family = v("--serifa");
       Chart.defaults.font.size = 13;
       Chart.defaults.elements.bar.borderWidth = 1;
       colors();

@@ -1,0 +1,5 @@
+{{- /* Caráter desenhado a partir dos traços reais (data/tracos.json). de/ate: intervalo de traços.
+      Sem JavaScript fica o SVG; com JavaScript, landing.js pinta por cima num canvas. */ -}}
+{{- $tracos := index hugo.Data.tracos .c -}}
+{{- $de := .de | default 0 -}}{{- $n := .n | default (len $tracos) -}}
+<span class="tinta {{ .classe }}" data-tinta="{{ .modo | default "parado" }}"><svg viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g transform="translate(0 900) scale(1 -1)">{{ range first $n (after $de $tracos) }}<path d="{{ .d }}" data-m="{{ .m }}"/>{{ end }}</g></svg></span>

@@ -21,11 +21,11 @@ O primeiro tentou passar por baixo do elefante, quase foi pisoteado e gritou:
 
 O segundo passou próximo à tromba:
 
-— *"Não! o elefante é um tubo flexível, deve ser uma cobra! vai dar o bote a qualquer momento!"*
+— *"Não! O elefante é um tubo flexível, deve ser uma cobra! Vai dar o bote a qualquer momento!"*
 
 O terceiro, menos afoito, pousou nas costas do elefante:
 
-— *"Calma! o elefante é uma cama quente e dura. Vamos descansar?"*
+— *"Calma! O elefante é uma cama quente e dura. Vamos descansar?"*
 
 Essa história tem [variações sendo contadas desde 500 AEC](https://pt.wikipedia.org/wiki/Os_Cegos_e_o_Elefante) e ilustra de forma simples o que Si Fu nos explicava:
 

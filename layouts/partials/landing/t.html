@@ -1,0 +1,2 @@
+{{- /* Texto com os caracteres chineses marcados com lang, para a fonte e a leitura em voz alta */ -}}
+{{- . | htmlEscape | replaceRE `(\p{Han}+)` `<span class="han" lang="zh-Hant">$1</span>` | safeHTML -}}

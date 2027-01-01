@@ -39,5 +39,6 @@
     light.addEventListener("change", function (e) { window.setTheme(e.matches ? "light" : "dark"); });
   })();
 </script>
-{{ $css := slice (resources.Get "css/main.css") (resources.Get "css/syntax.css") | resources.Concat "css/main.css" | resources.Minify | resources.Fingerprint }}
+{{ partial "fontes.html" . }}
+{{ $css := slice (resources.Get "css/tokens.css") (resources.Get "css/main.css") (resources.Get "css/syntax.css") | resources.Concat "css/main.css" | resources.Minify | resources.Fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">

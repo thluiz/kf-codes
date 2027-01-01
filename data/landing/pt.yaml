@@ -1,0 +1,139 @@
+# Landing em português (codigoskungfu.com). Dados comuns às três línguas: comum.yaml.
+# pt.yaml, en.yaml e es.yaml têm as mesmas linhas: a linha N de um é a linha N dos outros.
+# Depois de mudar um texto: python scripts/landing.py (confere a estrutura).
+
+lingua: { html: "pt-PT", og: "pt_PT", textos: "pt-BR" }
+
+meta:
+  titulo: "Códigos Kung Fu: Ving Tsun, filosofia e pensamento chinês"
+  descricao: "Uma casa para desenvolver o Kung Fu a partir do Sistema Ving Tsun, estudar filosofia e pensar na companhia de outras pessoas."
+
+menu:
+  - { nome: "A ideia", href: "#a-ideia" }
+  - { nome: "O que acontece aqui", href: "#o-que-acontece-aqui" }
+  - { nome: "A família", href: "#a-familia" }
+  - { nome: "Onde estamos", href: "#o-espaco" }
+  - { nome: "Blog", href: "/blog/" }
+  - { nome: "Contacto", href: "#contacto" }
+
+ids: { ideia: "a-ideia", atividades: "o-que-acontece-aqui", familia: "a-familia", textos: "textos", espaco: "o-espaco", contacto: "contacto" }
+
+ui:
+  saltar: "Saltar para o conteúdo"
+  principal: "Principal"
+  linguas: "Outras línguas"
+  rodape: "Rodapé"
+  licencas: "Licenças"
+  rolo: "功夫, Kung Fu, em caracteres chineses, com o selo Moy Chi Yau Si"
+  partilha: "Os caracteres 功夫 (Kung Fu) em pincel, com o selo Moy Chi Yau Si"
+  selo: "Selo de %s"
+  retrato: "Retrato de %s"
+  geracoes: ["1.ª geração", "2.ª geração", "3.ª geração", "4.ª geração", "5.ª geração", "6.ª geração", "7.ª geração"]
+
+abertura:
+  frase: "Uma casa para desenvolver o Kung Fu a partir do Sistema Ving Tsun, estudar filosofia e pensar na companhia de outras pessoas."
+  apoio: "Aulas de Ving Tsun, estudo, consultoria filosófica e mentorias."
+  discreta: "Centro da família Moy Chi Yau Si, ligado ao Instituto Julio Camacho."
+  botao: "Marcar uma conversa"
+  ligacao: "Ler os textos"
+  aviso: "Aberto desde dezembro de 2026."
+
+ideia:
+  titulo: "Kung Fu como desenvolvimento humano"
+  # Uma frase por passo: o desenho acompanha a leitura (1 inteiro, 2 功 = 工 + 力, 3 夫, 4 junta tudo).
+  passos:
+    - "Kung Fu escreve-se 功夫."
+    - "O primeiro caráter, 功, junta trabalho (工) e energia (力)."
+    - "O segundo, 夫, representa uma pessoa madura."
+    - "Lido pelos seus caracteres, o termo fala de amadurecimento pelo trabalho. Não há neles referência às artes marciais."
+  legendas: { trabalho: "trabalho", energia: "energia", pessoa: "pessoa madura" }
+  paragrafos:
+    - "O padeiro que se levanta às três da manhã há trinta anos tem Kung Fu. A avó que sabe o ponto do arroz sem medir nada também. As artes marciais podem conter Kung Fu, e aqui trabalhamos a partir de uma delas, o Ving Tsun."
+    - "O filósofo Ni Peimin usa o termo para o tempo e o esforço postos numa atividade, e também para a habilidade que daí resulta. Interessa-nos usar esse esforço para viver de acordo com os próprios valores. Daí a filosofia ter lugar nesta casa."
+
+atividades:
+  titulo: "O que acontece aqui"
+  vingtsun:
+    titulo: "Ving Tsun"
+    paragrafos:
+      - "O Ving Tsun é um sistema marcial chinês (Hai Tong, 系統) cuja fundação é atribuída a uma mulher, Yim Ving Tsun. A prática faz-se com o corpo e com outra pessoa, através de movimentos de combate simbólico. Aprende-se a técnica e, com ela, a perceber o outro e a situação antes de agir."
+    foto: { alt: "Julio Camacho a praticar sozinho numa sala de treino com soalho de madeira e retratos na parede", legenda: "Julio Camacho a praticar na antiga sede em Nova Iorque" }
+  filosofia:
+    titulo: "Filosofia e pensamento chinês"
+    paragrafos:
+      - "Estudo e conversa à volta de textos, termos e problemas. Um caráter basta para começar. 功, o primeiro de Kung Fu, leva ao trabalho, à energia e ao desenho de um arado. Há lugar para Confúcio, Lao Tzu e o que o budismo diz da impermanência. E para Epicuro, que ensinava num jardim e partilhava pão e água com os discípulos."
+      - "Na China, um filósofo podia ser também literato, político e matemático. Por isso falamos em pensamento chinês."
+    foto: { alt: "Campo de terra vermelha arada, com sulcos em curva", legenda: "Terra arada em Avaré, São Paulo. Foto de José Reynaldo da Fonseca," }
+  consultoria:
+    titulo: "Consultoria filosófica"
+    foto: { alt: "Quatro pessoas sentadas à volta de uma mesa, com canecas" }
+    paragrafos:
+      - "Conversas para examinar uma questão concreta: uma decisão, um conflito entre valores, uma palavra que se usa todos os dias sem saber bem o que quer dizer. A decisão fica sempre com quem traz a questão."
+      - "A consultoria filosófica não é psicoterapia nem um serviço de saúde, e não os substitui."
+    detalhes:
+      - { termo: "Para quem", texto: "Para quem já deu muitas voltas ao mesmo assunto e quer examiná-lo com outra pessoa. Não é preciso ter estudado filosofia." }
+      - { termo: "Como decorre", texto: "As sessões duram uma hora ou mais. Começa-se pela questão tal como ela é trazida. Depois examinam-se as palavras usadas, o que se está a dar por certo e as consequências de cada caminho. No fim, vê-se se há razão para marcar outra sessão." }
+  mentorias:
+    titulo: "Mentorias"
+    paragrafos:
+      - "Acompanhamento ao longo do tempo, com objetivos combinados no início e revistos pelo caminho. Pode partir da prática de Kung Fu, da carreira ou do trabalho com software, temas que também passam pelo blog."
+      - "Entre um encontro e o seguinte há trabalho para fazer, e é sobre ele que se conversa. Quem traz uma questão isolada pode começar pela consultoria."
+
+familia:
+  titulo: "A família e a linhagem"
+  nome: "Família Moy Chi Yau Si"
+  foto: { alt: "Placa de madeira escura com os caracteres 梅知友士門派 gravados a dourado, sobre uma parede de musgo verde", legenda: "Placa da família Moy Chi Yau Si" }
+  paragrafos:
+    - "O Ving Tsun transmite-se em família Kung Fu. Si Fu (師父) é quem a lidera e quem acompanha cada discípulo. Sem discípulo não há Si Fu."
+    - "Códigos Kung Fu é um centro da família Moy Chi Yau Si, liderada pelo Mestre Thiago Silva. Thilia Sousa é co-líder da família."
+    - "Moy Chi Yau Si é o nome Kung Fu que o Mestre Thiago Silva recebeu do seu Si Fu, o Mestre Sénior Julio Camacho. 梅 (Moy) é o sobrenome que Julio Camacho dá a todos os seus discípulos. 知 (Chi) é saber; 友 (Yau), amigo; 士 (Si) designa o letrado e também o guerreiro."
+  linhagem:
+    titulo: "De quem recebemos"
+    # Gerações 1 a 7 só têm nome, igual nas três línguas: estão em comum.yaml.
+    pessoas:
+      ip-man: { nome: "Patriarca Ip Man", resto: "" }
+      moy-yat: { nome: "Patriarca Moy Yat", resto: "discípulo de Ip Man" }
+      leo-imamura: { nome: "Grão-Mestre Leo Imamura", resto: "Moy Yat Sang, discípulo de Moy Yat" }
+      julio-camacho: { nome: "Mestre Sénior Julio Camacho", resto: "Moy Jo Lei Ou, discípulo de Leo Imamura, 11.ª geração do Sistema Ving Tsun" }
+      thiago-silva: { nome: "Mestre Thiago Silva", resto: "Moy Chi Yau Si, discípulo de Julio Camacho" }
+    transmissao:
+      ipman-moyyat: { alt: "Ip Man e Moy Yat em prática a dois, foto antiga", legenda: "Ip Man e Moy Yat" }
+      moyyat-imamura: { alt: "Moy Yat sentado e Leo Imamura de pé ao seu lado", legenda: "Moy Yat e Leo Imamura" }
+      imamura-camacho: { alt: "Julio Camacho e Leo Imamura em prática a dois", legenda: "Leo Imamura e Julio Camacho" }
+  instituto:
+    titulo: "O Instituto Julio Camacho"
+    paragrafos:
+      - "Julio Camacho foi aceite na família de Leo Imamura em 1992 e abriu o seu primeiro núcleo em 1995, no Rio de Janeiro. É Mestre Sénior desde 2014. Lidera o Clã Moy Jo Lei Ou, do qual a família Moy Chi Yau Si faz parte."
+      - "Criou o Instituto Julio Camacho para salvaguardar o Sistema Ving Tsun. O Instituto fomenta o trabalho dos descendentes legítimos diretos do Mestre na linhagem."
+      - "O Mestre Thiago Silva é um deles, e Códigos Kung Fu é parte desse trabalho. Para nós, a família faz parte do sistema, e é a partir dela que ele se refina e se transmite."
+    ligacao: { nome: "Instituto Julio Camacho", href: "https://juliocamacho.org/" }
+    foto: { alt: "Thiago Silva e Julio Camacho, lado a lado, a sorrir", legenda: "Thiago Silva e Mestre Julio Camacho" }
+
+textos:
+  titulo: "Para ler antes de vir"
+  # Só textos que existam nesta língua. Lista vazia: a secção e a ligação da abertura não aparecem.
+  lista:
+    - { pagina: "/kungfu/etimologia-do-termo-kung-fu", resumo: "O que dizem os dois caracteres de 功夫, a partir de um encontro com o Si Fu." }
+    - { pagina: "/kungfu/conhecendo-o-elefante", resumo: "Três morcegos cegos encontram um elefante pela primeira vez, e cada um descreve uma coisa diferente." }
+    - { pagina: "/kungfu/3-registros-da-existencia", resumo: "Insubstancialidade, sofrimento e impermanência no budismo, a partir de uma fala do Si Fu." }
+  ligacao: { nome: "Ver todos os textos", href: "/kungfu/" }
+
+espaco:
+  titulo: "Onde estamos"
+  mapa: "Ver no mapa"
+  # Moradas e mapa: comum.yaml. Um local sem texto aqui mostra só a morada.
+  matosinhos:
+    paragrafo: "O espaço fica junto ao Atelier Thilia, dedicado à arte e a projetos botânicos: terrários, kokedamas, biojoias, jardins verticais e plantas preservadas."
+    ligacao: { nome: "Conhecer o Atelier Thilia", href: "https://thilia.pt" }
+  # Texto alternativo: descreve a cena, sem nomes.
+  foto_porto: { alt: "Duas pessoas de pé numa sala, com uma parede de musgo ao fundo" }
+
+contacto:
+  titulo: "Marcar uma conversa"
+  paragrafo: "Escreva-nos a dizer o que procura: aulas de Ving Tsun, estudo, consultoria filosófica ou mentoria. Depois combinamos uma conversa."
+  foto: { alt: "Três pessoas sentadas numa esplanada, à volta de uma mesa de café" }
+  botao: "Marcar uma conversa"
+  botaoNome: "Marcar uma conversa (abre o WhatsApp)"   # para leitores de ecrã; começa pelo texto visível
+  mensagem: "Olá. Gostaria de marcar uma conversa sobre: "
+  horario: "Marque uma conversa e combinamos a hora"
+  rotulos: { whatsapp: "WhatsApp", email: "E-mail", horario: "Horário" }

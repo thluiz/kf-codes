@@ -1,0 +1,12 @@
+{{- /* Newsreader alojada no site. unicode-range: o browser só descarrega o ficheiro de que a página precisa. */ -}}
+{{- $base := "U+0000-00FF,U+2000-206F,U+2190-2193" -}}{{- $ext := "U+0100-024F,U+1E00-1EFF" -}}
+{{- $normal := resources.Get "landing/fontes/newsreader.woff2" | fingerprint -}}
+{{- $ficheiros := slice
+  (dict "f" $normal "s" "normal" "r" $base)
+  (dict "f" (resources.Get "landing/fontes/newsreader-italico.woff2" | fingerprint) "s" "italic" "r" $base)
+  (dict "f" (resources.Get "landing/fontes/newsreader-ext.woff2" | fingerprint) "s" "normal" "r" $ext)
+  (dict "f" (resources.Get "landing/fontes/newsreader-ext-italico.woff2" | fingerprint) "s" "italic" "r" $ext) -}}
+<link rel="preload" href="{{ $normal.RelPermalink }}" as="font" type="font/woff2" crossorigin>
+<style>
+{{ range $ficheiros }}@font-face{font-family:"Newsreader";src:url("{{ .f.RelPermalink }}") format("woff2");font-weight:300 600;font-style:{{ .s }};font-display:swap;unicode-range:{{ .r | safeCSS }}}
+{{ end }}</style>

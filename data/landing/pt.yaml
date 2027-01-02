@@ -49,7 +49,7 @@ ideia:
   legendas: { trabalho: "trabalho", energia: "energia", pessoa: "pessoa madura" }
   paragrafos:
     - "O padeiro que se levanta às três da manhã há trinta anos tem Kung Fu. A avó que sabe o ponto do arroz sem medir nada também. As artes marciais podem conter Kung Fu, e aqui trabalhamos a partir de uma delas, o Ving Tsun."
-    - "O filósofo Ni Peimin usa o termo para o tempo e o esforço postos numa atividade, e também para a habilidade que daí resulta. Interessa-nos usar esse esforço para viver de acordo com os próprios valores. Daí a filosofia ter lugar nesta casa."
+    - "O filósofo Ni Peimin usa o termo para o tempo e o esforço postos numa atividade, e também para a habilidade que daí resulta. Interessa-nos usar esse esforço para que cada um descubra como viver de acordo com os próprios valores."
 
 atividades:
   titulo: "O que acontece aqui"
@@ -61,8 +61,8 @@ atividades:
   filosofia:
     titulo: "Filosofia e pensamento chinês"
     paragrafos:
-      - "Estudo e conversa à volta de textos, termos e problemas. Um caráter basta para começar. 功, o primeiro de Kung Fu, leva ao trabalho, à energia e ao desenho de um arado. Há lugar para Confúcio, Lao Tzu e o que o budismo diz da impermanência. E para Epicuro, que ensinava num jardim e partilhava pão e água com os discípulos."
-      - "Na China, um filósofo podia ser também literato, político e matemático. Por isso falamos em pensamento chinês."
+      - "Estudo e conversa à volta de textos, termos e problemas. O caráter 功, o primeiro de Kung Fu, leva ao trabalho, à energia e ao desenho de um arado. Há lugar para Confúcio, Lao Tzu e o que o budismo diz da impermanência. E para Epicuro, que ensinava num jardim e partilhava pão e água com os discípulos."
+      - "Falamos em pensamento chinês porque, na China, um pensador podia ser também literato, político, matemático, sociólogo, antropólogo... enfim, um filósofo próximo do que o Ocidente concebeu."
     foto: { alt: "Lavrador conduz uma junta de bois com arado num campo, com uma aldeia e montes ao fundo", legenda: "Lavrar com bois em Boticas, Norte de Portugal, início dos anos 70. Foto de Donald Judge," }
   consultoria:
     titulo: "Consultoria filosófica"
@@ -78,7 +78,7 @@ atividades:
     foto: { alt: "Sessão de mentoria on-line, com código no ecrã e duas pessoas em videochamada" }
     paragrafos:
       - "Acompanhamento ao longo do tempo, com objetivos combinados no início e revistos pelo caminho. Pode partir da prática de Kung Fu, da carreira ou do trabalho com software, temas que também passam pelo blog."
-      - "Entre um encontro e o seguinte há trabalho para fazer, e é sobre ele que se conversa. Quem traz uma questão isolada pode começar pela consultoria."
+      - "Há trabalho para fazer entre encontros, e a conversa parte dele. Quem traz uma questão isolada pode começar pela consultoria."
 
 familia:
   titulo: "A família e a linhagem"
@@ -107,7 +107,7 @@ familia:
     paragrafos:
       - "Julio Camacho ingressou na família de Leo Imamura em 1992 e abriu o seu primeiro núcleo em 1995, no Rio de Janeiro. É Mestre Sénior desde 2014. Lidera o Clã Moy Jo Lei Ou, do qual a família Moy Chi Yau Si faz parte."
       - "Criou o Instituto para garantir a transmissão pura e completa do Sistema Ving Tsun. O Instituto fomenta e chancela o trabalho dos descendentes legítimos diretos dos Mestres na linhagem."
-      - "O Mestre Thiago Silva é um deles, e Códigos Kung Fu é parte desse trabalho. Para nós, a família faz parte do sistema, e é a partir dela que ele se refina e se transmite."
+      - "O Mestre Thiago Silva é um deles, e Códigos Kung Fu é parte desse trabalho. Para nós, a família faz parte do sistema."
     ligacao: { nome: "Instituto Julio Camacho", href: "https://juliocamacho.org/" }
     foto: { alt: "Thiago Silva e Julio Camacho, lado a lado, a sorrir", legenda: "Thiago Silva e Mestre Julio Camacho" }
 
@@ -133,7 +133,7 @@ espaco:
 
 contacto:
   titulo: "Marcar uma conversa"
-  paragrafo: "Escreva-nos a dizer o que procura: aulas de Ving Tsun, estudo, consultoria filosófica ou mentoria. Depois combinamos uma conversa."
+  paragrafo: "Escreva-nos a dizer o que procura: aulas de Ving Tsun, estudo, consultoria filosófica ou mentoria."
   foto: { alt: "Duas pessoas lado a lado, a sorrir, com um painel de musgo e um quadro de carimbos ao fundo" }
   botao: "Marcar uma conversa"
   botaoNome: "Marcar uma conversa (abre o WhatsApp)"   # para leitores de ecrã; começa pelo texto visível

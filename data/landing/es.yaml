@@ -49,7 +49,7 @@ ideia:
   legendas: { trabalho: "trabajo", energia: "energía", pessoa: "persona madura" }
   paragrafos:
     - "El panadero que lleva treinta años levantándose a las tres de la mañana tiene Kung Fu. La abuela que conoce el punto del arroz sin medir nada, también. Las artes marciales pueden contener Kung Fu, y aquí trabajamos a partir de una de ellas, el Ving Tsun."
-    - "El filósofo Ni Peimin usa el término para el tiempo y el esfuerzo puestos en una actividad, y también para la habilidad que resulta de ellos. Nos interesa usar ese esfuerzo para vivir de acuerdo con los propios valores. De ahí que la filosofía tenga un lugar en esta casa."
+    - "El filósofo Ni Peimin usa el término para el tiempo y el esfuerzo puestos en una actividad, y también para la habilidad que resulta de ellos. Nos interesa usar ese esfuerzo para que cada uno descubra cómo vivir de acuerdo con sus propios valores."
 
 atividades:
   titulo: "Qué ocurre aquí"
@@ -61,8 +61,8 @@ atividades:
   filosofia:
     titulo: "Filosofía y pensamiento chino"
     paragrafos:
-      - "Estudio y conversación en torno a textos, términos y problemas. Un carácter basta para empezar. 功, el primero de Kung Fu, lleva al trabajo, a la energía y al dibujo de un arado. Hay lugar para Confucio, Lao Tzu y lo que el budismo dice de la impermanencia. Y para Epicuro, que enseñaba en un jardín y compartía pan y agua con sus discípulos."
-      - "En China, un filósofo podía ser también literato, político y matemático. Por eso hablamos de pensamiento chino."
+      - "Estudio y conversación en torno a textos, términos y problemas. El carácter 功, el primero de Kung Fu, lleva al trabajo, a la energía y al dibujo de un arado. Hay lugar para Confucio, Lao Tzu y lo que el budismo dice de la impermanencia. Y para Epicuro, que enseñaba en un jardín y compartía pan y agua con sus discípulos."
+      - "Hablamos de pensamiento chino porque, en China, un pensador podía ser también literato, político, matemático, sociólogo, antropólogo... en fin, un filósofo próximo a lo que Occidente concibió."
     foto: { alt: "Un labrador guía una yunta de bueyes con arado en un campo, con una aldea y montes al fondo", legenda: "Labranza con bueyes en Boticas, norte de Portugal, principios de los años 70. Foto de Donald Judge," }
   consultoria:
     titulo: "Consultoría filosófica"
@@ -78,7 +78,7 @@ atividades:
     foto: { alt: "Sesión de mentoría en línea, con código en la pantalla y dos personas en videollamada" }
     paragrafos:
       - "Acompañamiento a lo largo del tiempo, con objetivos acordados al principio y revisados por el camino. Puede partir de la práctica de Kung Fu, de la carrera profesional o del trabajo con software, temas que también pasan por el blog."
-      - "Entre un encuentro y el siguiente hay trabajo por hacer, y sobre él se conversa. Quien trae una cuestión aislada puede empezar por la consultoría."
+      - "Hay trabajo por hacer entre encuentros, y la conversación parte de él. Quien trae una cuestión aislada puede empezar por la consultoría."
 
 familia:
   titulo: "La familia y el linaje"
@@ -107,7 +107,7 @@ familia:
     paragrafos:
       - "Julio Camacho fue aceptado en la familia de Leo Imamura en 1992 y abrió su primer núcleo en 1995, en Río de Janeiro. Es Maestro Sénior desde 2014. Lidera el Clan Moy Jo Lei Ou, del que forma parte la familia Moy Chi Yau Si."
       - "Creó el Instituto para garantizar la transmisión pura y completa del Sistema Ving Tsun. El Instituto fomenta y avala el trabajo de los descendientes legítimos directos de los Maestros en el linaje."
-      - "El Maestro Thiago Silva es uno de ellos, y Códigos Kung Fu es parte de ese trabajo. Para nosotros, la familia forma parte del sistema, y es a partir de ella como este se refina y se transmite."
+      - "El Maestro Thiago Silva es uno de ellos, y Códigos Kung Fu es parte de ese trabajo. Para nosotros, la familia forma parte del sistema."
     ligacao: { nome: "Instituto Julio Camacho", href: "https://juliocamacho.org/" }
     foto: { alt: "Thiago Silva y Julio Camacho, uno al lado del otro, sonriendo", legenda: "Thiago Silva y el Maestro Julio Camacho" }
 
@@ -133,7 +133,7 @@ espaco:
 
 contacto:
   titulo: "Concertar una conversación"
-  paragrafo: "Escríbenos y dinos qué buscas: clases de Ving Tsun, estudio, consultoría filosófica o mentoría. Después concertamos una conversación."
+  paragrafo: "Escríbenos y dinos qué buscas: clases de Ving Tsun, estudio, consultoría filosófica o mentoría."
   foto: { alt: "Dos personas, una al lado de la otra, sonriendo, con un panel de musgo y un cuadro de sellos al fondo" }
   botao: "Concertar una conversación"
   botaoNome: "Concertar una conversación (abre WhatsApp)"   # para leitores de ecrã; começa pelo texto visível

@@ -49,7 +49,7 @@ ideia:
   legendas: { trabalho: "work", energia: "energy", pessoa: "mature person" }
   paragrafos:
     - "The baker who has been getting up at three in the morning for thirty years has Kung Fu. So does the grandmother who knows when the rice is right without measuring anything. Martial arts can contain Kung Fu, and here we work from one of them, Ving Tsun."
-    - "The philosopher Ni Peimin uses the term for the time and effort put into an activity, and also for the ability that results from them. We are interested in using that effort to live according to our own values. That is why philosophy has a place in this home."
+    - "The philosopher Ni Peimin uses the term for the time and effort put into an activity, and also for the ability that results from them. We are interested in using that effort so that each person can discover how to live according to their own values."
 
 atividades:
   titulo: "What happens here"
@@ -61,8 +61,8 @@ atividades:
   filosofia:
     titulo: "Philosophy and Chinese thought"
     paragrafos:
-      - "Study and conversation around texts, terms, and problems. One character is enough to begin. 功, the first in Kung Fu, leads to work, to energy, and to the drawing of a plow. There is room for Confucius, Lao Tzu, and what Buddhism says about impermanence. And for Epicurus, who taught in a garden and shared bread and water with his disciples."
-      - "In China, a philosopher could also be a man of letters, a politician, and a mathematician. That is why we speak of Chinese thought."
+      - "Study and conversation around texts, terms, and problems. The character 功, the first in Kung Fu, leads to work, to energy, and to the drawing of a plow. There is room for Confucius, Lao Tzu, and what Buddhism says about impermanence. And for Epicurus, who taught in a garden and shared bread and water with his disciples."
+      - "We speak of Chinese thought because, in China, a thinker could also be a man of letters, a politician, a mathematician, a sociologist, an anthropologist... in short, a philosopher close to what the West conceived."
     foto: { alt: "A farmer guides a pair of oxen pulling a plow across a field, with a village and hills behind", legenda: "Plowing with oxen in Boticas, northern Portugal, early 1970s. Photo by Donald Judge," }
   consultoria:
     titulo: "Philosophical consultation"
@@ -78,7 +78,7 @@ atividades:
     foto: { alt: "Online mentoring session, with code on the screen and two people on a video call" }
     paragrafos:
       - "Guidance over time, with goals agreed on at the start and revised along the way. It can start from Kung Fu practice, from a career, or from work with software, subjects that also come up on the blog."
-      - "Between one meeting and the next there is work to do, and that work is what the conversation is about. Anyone with a single, separate question can start with the consultation."
+      - "There is work to do between meetings, and the conversation starts from it. Anyone with a single, separate question can start with the consultation."
 
 familia:
   titulo: "The family and the lineage"
@@ -107,7 +107,7 @@ familia:
     paragrafos:
       - "Julio Camacho was accepted into the family of Leo Imamura in 1992 and opened his first center in 1995, in Rio de Janeiro. He has been a Senior Master since 2014. He leads the Moy Jo Lei Ou Clan, of which the Moy Chi Yau Si Family is a part."
       - "He created the Instituto to ensure the pure and complete transmission of the Ving Tsun System. The Instituto fosters and endorses the work of the legitimate direct descendants of the Masters in the lineage."
-      - "Master Thiago Silva is one of them, and Códigos Kung Fu is part of that work. For us, the family is part of the system, and it is from the family that the system is refined and transmitted."
+      - "Master Thiago Silva is one of them, and Códigos Kung Fu is part of that work. For us, the family is part of the system."
     ligacao: { nome: "Instituto Julio Camacho", href: "https://juliocamacho.org/en/" }
     foto: { alt: "Thiago Silva and Julio Camacho side by side, smiling", legenda: "Thiago Silva and Master Julio Camacho" }
 
@@ -133,7 +133,7 @@ espaco:
 
 contacto:
   titulo: "Schedule a conversation"
-  paragrafo: "Write to us and say what you are looking for: Ving Tsun classes, study, philosophical consultation, or mentoring. Then we will arrange a conversation."
+  paragrafo: "Write to us and say what you are looking for: Ving Tsun classes, study, philosophical consultation, or mentoring."
   foto: { alt: "Two people side by side, smiling, with a moss panel and a framed print of seals in the background" }
   botao: "Schedule a conversation"
   botaoNome: "Schedule a conversation (opens WhatsApp)"   # para leitores de ecrã; começa pelo texto visível

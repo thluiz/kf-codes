@@ -69,7 +69,7 @@ def textos(lingua, nome, comum):
         for x in t[k].get("detalhes", []):
             p(f"**{x['termo']}.** {x['texto']}")
         if "legenda" in t[k].get("foto", {}):
-            p(f"*Foto: {t[k]['foto']['legenda']}{' ' + comum['licenca_arado']['nome'] if k == 'filosofia' else ''}*")
+            p(f"*Foto: {t[k]['foto']['legenda']}{' ' + comum['licenca_filosofia']['nome'] if k == 'filosofia' else ''}*")
     titulo(4, f["titulo"])
     p(f"### {f['nome']} {comum['nome_kung_fu']}")
     for x in f["paragrafos"]:

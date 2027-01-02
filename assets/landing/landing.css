@@ -118,9 +118,11 @@ figcaption { margin-top: 10px; font-size: .97rem; line-height: 1.4; color: var(-
 .item + .item { border-top: 1px solid var(--tinta); }
 .filosofia .item { padding-top: clamp(72px, 9vw, 136px); }
 .campo-imagem { position: relative; overflow: hidden; }
-.campo-imagem img { width: 100%; height: clamp(300px, 46vw, 720px); object-fit: cover; object-position: 40% 60%; }
-.campo-imagem .tinta { position: absolute; height: 92%; top: 2%; right: max(2vw, (100vw - 1400px) / 2); }
+/* Boticas: lavrador e bois ocupam o canto inferior direito. O deslize mede-se a partir do fundo, para nunca os cortar; o 力 fica na terra livre, à esquerda */
+.campo-imagem img { --folga: 1.7vw; width: 100%; height: clamp(300px, 46vw, max(720px, 22vw)); object-fit: cover; object-position: 50% 100%; }
+.campo-imagem .tinta { position: absolute; width: 27vw; left: 13vw; bottom: 0; }
 .campo figcaption { padding-inline: var(--largo); }
+.campo figcaption a { white-space: nowrap; }
 /* Mentorias: a foto é um ecrã com código, por isso leva a coluna larga e fica parada */
 .mentorias { grid-template-rows: auto 1fr; }
 .mentorias h3 + .moldura { grid-area: 1 / 2 / span 2; align-self: start; margin-top: .5em; }
@@ -215,8 +217,8 @@ dt { color: var(--suave); }
   .com-passos .passo { padding-block: 9svh; }
   .vingtsun img { min-height: 0; aspect-ratio: 1 / 1; }
   .vingtsun-texto { padding: 40px var(--margem) 64px; }
-  .campo-imagem img { height: 78vw; }
-  .campo-imagem .tinta { height: auto; width: 74vw; top: 3vw; right: -4vw; }
+  .campo-imagem img { --folga: 0px; height: 78vw; object-position: 95% 100%; }
+  .campo-imagem .tinta { width: 30vw; left: -2vw; bottom: 1vw; }
   .linhagem ol { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .linhagem li, .linhagem li.antiga { grid-column: auto; display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 20px; align-items: center; padding: 0; }
   .antiga .marca-geracao { width: 76px; margin: 0; }
@@ -243,5 +245,5 @@ dt { color: var(--suave); }
   }
 }
 @keyframes aproxima { from { scale: 1.14; } to { scale: 1; } }
-@keyframes desliza { from { object-position: 40% 20%; } to { object-position: 40% 100%; } }
+@keyframes desliza { from { object-position: 95% calc(100% + var(--folga)); } to { object-position: 95% 100%; } }
 @media print { .js .tinta svg { visibility: visible !important; } .tinta canvas { display: none; } .js .linhagem li *, .js .selo-assinatura { opacity: 1 !important; } }

@@ -8,9 +8,10 @@ Os dados estão em data/tracos.json e no HTML da página inicial. Texto da licen
 
 3. Fonte LXGW WenKai TC (subconjunto de 13 caracteres). SIL Open Font License 1.1. Secção C.
 
-4. Fotografia da terra arada em Avaré, São Paulo, Brasil
-Autor: José Reynaldo da Fonseca. Licença: CC BY 2.5, https://creativecommons.org/licenses/by/2.5/
-Recortada e redimensionada, com o caráter 力 sobreposto.
+4. Fotografia da lavoura com bois em Boticas, Portugal, início dos anos 70
+Título: Portugal Early 1970s Boticas Oxen Plouging. Autor: Donald Judge. Licença: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+Fonte: https://commons.wikimedia.org/wiki/File:Portugal_Early_1970s_Boticas_Oxen_Plouging_(50871548317).jpg
+Recortada e redimensionada, com as cores suavizadas na página e o caráter 力 sobreposto.
 
 ======== A. ARPHIC PUBLIC LICENSE ========
 

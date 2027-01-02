@@ -99,8 +99,8 @@
   <article class="filosofia">
     <div class="item"><h3>{{ .titulo }}</h3><div class="prosa">{{ range .paragrafos }}<p>{{ partial "landing/t.html" . }}</p>{{ end }}</div></div>
     <figure class="campo">
-      <div class="campo-imagem">{{ partial "landing/foto.html" (dict "foto" .foto "ficheiro" $c.fotos.filosofia "sizes" "100vw") }}{{ partial "landing/tinta.html" (dict "c" "功" "de" 3 "modo" "ao-ver" "classe" "tinta-clara") }}</div>
-      {{ partial "landing/legenda.html" (merge .foto (dict "licenca" $c.licenca_arado)) }}
+      <div class="campo-imagem">{{ partial "landing/foto.html" (dict "foto" .foto "ficheiro" $c.fotos.filosofia "sizes" "(max-width: 860px) 142vw, 100vw") }}{{ partial "landing/tinta.html" (dict "c" "功" "de" 3 "modo" "ao-ver" "classe" "tinta-clara") }}</div>
+      {{ partial "landing/legenda.html" (merge .foto (dict "licenca" $c.licenca_filosofia)) }}
     </figure>
   </article>
   {{ end }}

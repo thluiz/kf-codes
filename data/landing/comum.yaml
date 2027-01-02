@@ -10,7 +10,7 @@ nome_kung_fu: "梅知友士"
 # Ficheiros em assets/landing/fotos
 fotos:
   vingtsun: "julio-camacho-nova-york.jpg"
-  filosofia: "arado.jpg"
+  filosofia: "boticas.jpg"
   consultoria: "mesa.jpg"
   mentorias: "mentoria-online.jpg"
   mentorias_estreita: "mentoria-online-estreita.jpg"   # telemóvel: código em cima, os dois quadros em baixo
@@ -20,7 +20,7 @@ fotos:
   espaco: "douro.jpg"
   espaco_estreita: "douro-estreita.jpg"   # telemóvel: só o rio e a ponte
   transmissao: ["ipman-moyyat", "moyyat-imamura", "imamura-camacho", "camacho-silva"]   # .jpg; alt e legenda em cada língua
-licenca_arado: { nome: "CC BY 2.5", href: "https://creativecommons.org/licenses/by/2.5/" }
+licenca_filosofia: { nome: "CC BY 2.0", href: "https://creativecommons.org/licenses/by/2.0/" }
 
 # selo e retrato: ficheiros em assets/landing/selos. Sem nenhum dos dois, mostra-se o número da geração (nunca um selo inventado).
 # Com nome aqui: gerações 1 a 7, mais pequenas. Sem nome: título e texto em linhagem.pessoas de cada língua.

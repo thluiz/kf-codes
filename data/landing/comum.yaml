@@ -36,7 +36,7 @@ linhagem:
   - { id: "moy-yat", retrato: "retrato-moy-yat.webp" }
   - { id: "leo-imamura", retrato: "retrato-leo-imamura.webp" }
   - { id: "julio-camacho", retrato: "retrato-julio-camacho.webp" }
-  - { id: "thiago-silva", retrato: "retrato-thiago-silva.webp" }
+  - { id: "thiago-silva", retrato: "retrato-thiago-silva-2.webp" }
 
 locais:
   - id: "matosinhos"

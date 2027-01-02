@@ -93,7 +93,7 @@ familia:
     # Gerações 1 a 7 só têm nome, igual nas três línguas: estão em comum.yaml.
     pessoas:
       ip-man: { nome: "Patriarca Ip Man", resto: "" }
-      moy-yat: { nome: "Patriarca Moy Yat", resto: "discípulo de Ip Man" }
+      moy-yat: { nome: "Grão-Mestre Moy Yat", resto: "discípulo de Ip Man" }
       leo-imamura: { nome: "Grão-Mestre Leo Imamura", resto: "Moy Yat Sang, discípulo de Moy Yat" }
       julio-camacho: { nome: "Mestre Sénior Julio Camacho", resto: "Moy Jo Lei Ou, discípulo de Leo Imamura, 11.ª geração do Sistema Ving Tsun" }
       thiago-silva: { nome: "Mestre Thiago Silva", resto: "Moy Chi Yau Si, discípulo de Julio Camacho" }
@@ -106,7 +106,7 @@ familia:
     titulo: "O Instituto Julio Camacho"
     paragrafos:
       - "Julio Camacho ingressou na família de Leo Imamura em 1992 e abriu o seu primeiro núcleo em 1995, no Rio de Janeiro. É Mestre Sénior desde 2014. Lidera o Clã Moy Jo Lei Ou, do qual a família Moy Chi Yau Si faz parte."
-      - "Criou o Instituto para garantir a transmissão pura e completa do Sistema Ving Tsun. O Instituto fomenta e chancela o trabalho dos descendentes legítimos diretos dos Mestres na linhagem."
+      - "Criou o Instituto para garantir a transmissão pura e completa do Sistema Ving Tsun. O Instituto fomenta, salvaguarda e chancela o trabalho dos descendentes legítimos, honrando o compromisso do Grão-Mestre Moy Yat de preservar o Sistema Ving Tsun de Kung Fu."
       - "O Mestre Thiago Silva é um deles, e Códigos Kung Fu é parte desse trabalho. Para nós, a família faz parte do sistema."
     ligacao: { nome: "Instituto Julio Camacho", href: "https://juliocamacho.org/" }
     foto: { alt: "Thiago Silva e Julio Camacho, lado a lado, a sorrir", legenda: "Thiago Silva e Mestre Julio Camacho" }

@@ -41,7 +41,7 @@ linhagem:
 locais:
   - id: "matosinhos"
     cidade: "Matosinhos"
-    linhas: ["Atelier Thilia", "Rua Primeiro de\u00a0Dezembro,\u00a0353"]
+    linhas: ["Rua Primeiro de\u00a0Dezembro,\u00a0353"]
     mapa: "https://www.google.com/maps/search/?api=1&query=Rua%20Primeiro%20de%20Dezembro%20353%2C%20Matosinhos%2C%20Portugal"
   - id: "porto"
     cidade: "Porto"

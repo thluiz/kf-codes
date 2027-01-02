@@ -96,7 +96,7 @@ def textos(lingua, nome, comum):
         p("Esta secção não aparece enquanto não houver textos do blog nesta língua.")
     titulo(6, e["titulo"])
     for x in comum["locais"]:
-        p(f"### {x['cidade']}", "", ", ".join(x["linhas"]).replace("\u00a0", " "))
+        p(f"### {x['cidade']}", "", ", ".join([*filter(None, [e.get(x["id"], {}).get("nome")]), *x["linhas"]]).replace("\u00a0", " "))
         if "mapa" in x:
             p(f"**Ligação:** {e['mapa']}")
         if x["id"] in e:

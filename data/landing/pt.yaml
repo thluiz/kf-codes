@@ -85,8 +85,8 @@ familia:
   nome: "Família Moy Chi Yau Si"
   foto: { alt: "Placa de madeira escura com os caracteres 梅知友士門派 gravados a dourado, sobre uma parede de musgo verde", legenda: "Placa da família Moy Chi Yau Si" }
   paragrafos:
-    - "O Ving Tsun transmite-se em família Kung Fu. Si Fu (師父) é quem a lidera e quem acompanha cada discípulo. Sem discípulo não há Si Fu."
-    - "Códigos Kung Fu é um centro da família Moy Chi Yau Si, liderada pelo Mestre Thiago Silva. Thilia Sousa é co-líder da família."
+    - "O Ving Tsun transmite-se em família Kung Fu. Si Fu (師父) é quem a lidera e quem acompanha cada discípulo."
+    - "O Si Fu da família Moy Chi Yau Si é o Mestre Thiago Silva, e Códigos Kung Fu é um centro dessa família. Thilia Sousa é co-líder."
     - "Moy Chi Yau Si é o nome Kung Fu que o Mestre Thiago Silva recebeu do seu Si Fu, o Mestre Sénior Julio Camacho. 梅 (Moy) é o sobrenome que Julio Camacho dá a todos os seus discípulos. 知 (Chi) é saber; 友 (Yau), amigo; 士 (Si) designa o letrado e também o guerreiro."
   linhagem:
     titulo: "De quem recebemos"
@@ -105,8 +105,8 @@ familia:
   instituto:
     titulo: "O Instituto Julio Camacho"
     paragrafos:
-      - "Julio Camacho foi aceite na família de Leo Imamura em 1992 e abriu o seu primeiro núcleo em 1995, no Rio de Janeiro. É Mestre Sénior desde 2014. Lidera o Clã Moy Jo Lei Ou, do qual a família Moy Chi Yau Si faz parte."
-      - "Criou o Instituto Julio Camacho para salvaguardar o Sistema Ving Tsun. O Instituto fomenta o trabalho dos descendentes legítimos diretos do Mestre na linhagem."
+      - "Julio Camacho ingressou na família de Leo Imamura em 1992 e abriu o seu primeiro núcleo em 1995, no Rio de Janeiro. É Mestre Sénior desde 2014. Lidera o Clã Moy Jo Lei Ou, do qual a família Moy Chi Yau Si faz parte."
+      - "Criou o Instituto para garantir a transmissão pura e completa do Sistema Ving Tsun. O Instituto fomenta e chancela o trabalho dos descendentes legítimos diretos dos Mestres na linhagem."
       - "O Mestre Thiago Silva é um deles, e Códigos Kung Fu é parte desse trabalho. Para nós, a família faz parte do sistema, e é a partir dela que ele se refina e se transmite."
     ligacao: { nome: "Instituto Julio Camacho", href: "https://juliocamacho.org/" }
     foto: { alt: "Thiago Silva e Julio Camacho, lado a lado, a sorrir", legenda: "Thiago Silva e Mestre Julio Camacho" }
@@ -115,9 +115,9 @@ textos:
   titulo: "Para ler antes de vir"
   # Só textos que existam nesta língua. Lista vazia: a secção e a ligação da abertura não aparecem.
   lista:
-    - { pagina: "/kungfu/etimologia-do-termo-kung-fu", resumo: "O que dizem os dois caracteres de 功夫, a partir de um encontro com o Si Fu." }
+    - { pagina: "/kungfu/etimologia-do-termo-kung-fu", resumo: "O que dizem os dois caracteres de 功夫, a partir de um encontro com o Si Fu Julio Camacho." }
     - { pagina: "/kungfu/conhecendo-o-elefante", resumo: "Três morcegos cegos encontram um elefante pela primeira vez, e cada um descreve uma coisa diferente." }
-    - { pagina: "/kungfu/3-registros-da-existencia", resumo: "Insubstancialidade, sofrimento e impermanência no budismo, a partir de uma fala do Si Fu." }
+    - { pagina: "/kungfu/3-registros-da-existencia", resumo: "Insubstancialidade, sofrimento e impermanência no budismo, a partir de uma fala do Si Fu Julio Camacho." }
   ligacao: { nome: "Ver todos os textos", href: "/kungfu/" }
 
 espaco:
@@ -125,8 +125,9 @@ espaco:
   mapa: "Ver no mapa"
   # Moradas e mapa: comum.yaml. Um local sem texto aqui mostra só a morada.
   matosinhos:
-    paragrafo: "O espaço fica junto ao Atelier Thilia, dedicado à arte e a projetos botânicos: terrários, kokedamas, biojoias, jardins verticais e plantas preservadas."
-    ligacao: { nome: "Conhecer o Atelier Thilia", href: "https://thilia.pt" }
+    nome: "Nosso Atelier"
+    paragrafo: "O Atelier é um espaço multiartístico, dedicado a louvar e a preservar a vida. É a sede da arte botânica de Thilia Sousa, com terrários, kokedamas, biojoias, jardins verticais e plantas preservadas. É também a sede da arte de viver do Mestre Thiago Silva, por meio do Ving Tsun Kung Fu e da Filosofia."
+    ligacao: { nome: "Conhecer a arte botânica de Thilia", href: "https://thilia.pt" }
   # Texto alternativo: descreve a cena, sem nomes.
   foto: { alt: "Vista do rio Douro entre encostas verdes e casas, com uma ponte em arco ao fundo", legenda: "O Douro, no Porto. Foto de Thiago Silva" }
 

@@ -183,7 +183,7 @@
     <li>
       <h3>{{ .cidade }}</h3>
       <div>
-        <p class="morada">{{ delimit .linhas "<br>" | safeHTML }}</p>
+        <p class="morada">{{ with $t }}{{ with .nome }}{{ . }}<br>{{ end }}{{ end }}{{ delimit .linhas "<br>" | safeHTML }}</p>
         {{ with .mapa }}<p><a class="ligacao" href="{{ . }}" rel="noopener">{{ $e.mapa }}</a></p>{{ end }}
       </div>
       {{ with $t }}<div>

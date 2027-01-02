@@ -85,8 +85,8 @@ familia:
   nome: "Moy Chi Yau Si Family"
   foto: { alt: "Dark wooden plaque with the characters 梅知友士門派 carved in gold, against a wall of green moss", legenda: "Plaque of the Moy Chi Yau Si Family" }
   paragrafos:
-    - "Ving Tsun is transmitted within a Kung Fu Family. The Si Fu (師父) is the one who leads it and who accompanies each disciple. Without a disciple, there is no Si Fu."
-    - "Códigos Kung Fu is a center of the Moy Chi Yau Si Family, led by Master Thiago Silva. Thilia Sousa is co-leader of the family."
+    - "Ving Tsun is transmitted within a Kung Fu Family. The Si Fu (師父) is the one who leads it and who accompanies each disciple."
+    - "The Si Fu of the Moy Chi Yau Si Family is Master Thiago Silva, and Códigos Kung Fu is a center of that family. Thilia Sousa is co-leader."
     - "Moy Chi Yau Si is the Kung Fu Name that Master Thiago Silva received from Senior Master Julio Camacho, Thiago’s Si Fu. 梅 (Moy) is the surname that Julio Camacho gives to all his disciples. 知 (Chi) is to know; 友 (Yau), friend; 士 (Si) refers to the scholar and also to the warrior."
   linhagem:
     titulo: "From whom we received it"
@@ -106,7 +106,7 @@ familia:
     titulo: "The Instituto Julio Camacho"
     paragrafos:
       - "Julio Camacho was accepted into the family of Leo Imamura in 1992 and opened his first center in 1995, in Rio de Janeiro. He has been a Senior Master since 2014. He leads the Moy Jo Lei Ou Clan, of which the Moy Chi Yau Si Family is a part."
-      - "He created the Instituto Julio Camacho to safeguard the Ving Tsun System. The Instituto fosters the work of the Master’s legitimate direct descendants in the lineage."
+      - "He created the Instituto to ensure the pure and complete transmission of the Ving Tsun System. The Instituto fosters and endorses the work of the legitimate direct descendants of the Masters in the lineage."
       - "Master Thiago Silva is one of them, and Códigos Kung Fu is part of that work. For us, the family is part of the system, and it is from the family that the system is refined and transmitted."
     ligacao: { nome: "Instituto Julio Camacho", href: "https://juliocamacho.org/en/" }
     foto: { alt: "Thiago Silva and Julio Camacho side by side, smiling", legenda: "Thiago Silva and Master Julio Camacho" }
@@ -115,9 +115,9 @@ textos:
   titulo: "To read before you come"
   # Só textos que existam nesta língua. Lista vazia: a secção e a ligação da abertura não aparecem.
   lista:
-    - { pagina: "/kungfu/etimologia-do-termo-kung-fu", resumo: "What the two characters of 功夫 say, from a meeting with Si Fu." }
+    - { pagina: "/kungfu/etimologia-do-termo-kung-fu", resumo: "What the two characters of 功夫 say, from a meeting with Si Fu Julio Camacho." }
     - { pagina: "/kungfu/conhecendo-o-elefante", resumo: "Three blind bats come across an elephant for the first time, and each one describes something different." }
-    - { pagina: "/kungfu/3-registros-da-existencia", resumo: "Insubstantiality, suffering, and impermanence in Buddhism, from a talk by Si Fu." }
+    - { pagina: "/kungfu/3-registros-da-existencia", resumo: "Insubstantiality, suffering, and impermanence in Buddhism, from a talk by Si Fu Julio Camacho." }
   ligacao: { nome: "See all texts", href: "/kungfu/" }
 
 espaco:
@@ -125,8 +125,9 @@ espaco:
   mapa: "View on map"
   # Moradas e mapa: comum.yaml. Um local sem texto aqui mostra só a morada.
   matosinhos:
-    paragrafo: "The space is next to Atelier Thilia, dedicated to art and botanical projects: terrariums, kokedamas, bio-jewelry, vertical gardens, and preserved plants."
-    ligacao: { nome: "Get to know Atelier Thilia", href: "https://thilia.pt/en/" }
+    nome: "Our Atelier"
+    paragrafo: "The Atelier is a multi-arts space, dedicated to praising and preserving life. It is home to the botanical art of Thilia Sousa, with terrariums, kokedamas, bio-jewelry, vertical gardens, and preserved plants. It is also home to Master Thiago Silva’s art of living, through Ving Tsun Kung Fu and Philosophy."
+    ligacao: { nome: "Get to know Thilia’s botanical art", href: "https://thilia.pt/en/" }
   # Texto alternativo: descreve a cena, sem nomes.
   foto: { alt: "View of the Douro River between green slopes and houses, with an arch bridge in the distance", legenda: "The Douro, in Porto. Photo by Thiago Silva" }
 

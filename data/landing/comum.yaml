@@ -32,7 +32,7 @@ linhagem:
   - { nome: "Leung Yi Tai", geracao: 5, selo: "leung-yi-tai.webp" }
   - { nome: "Leung Jaan", geracao: 6, selo: "leung-jaan.webp" }
   - { nome: "Chan Wah Sun", geracao: 7, selo: "chan-wah-sun.webp" }
-  - { id: "ip-man", selo: "ip-man.webp" }
+  - { id: "ip-man", retrato: "retrato-ip-man.webp" }
   - { id: "moy-yat", retrato: "retrato-moy-yat.webp" }
   - { id: "leo-imamura", retrato: "retrato-leo-imamura.webp" }
   - { id: "julio-camacho", retrato: "retrato-julio-camacho.webp" }

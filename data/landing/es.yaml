@@ -92,11 +92,11 @@ familia:
     titulo: "De quién lo recibimos"
     # Gerações 1 a 7 só têm nome, igual nas três línguas: estão em comum.yaml.
     pessoas:
-      ip-man: { nome: "Patriarca Ip Man", resto: "" }
-      moy-yat: { nome: "Gran Maestro Moy Yat", resto: "discípulo de Ip Man" }
+      ip-man: { nome: "Patriarca Ip Man", resto: "8.ª\u00a0generación" }
+      moy-yat: { nome: "Patriarca Moy Yat", resto: "discípulo de Ip Man" }
       leo-imamura: { nome: "Gran Maestro Leo Imamura", resto: "Moy Yat Sang, discípulo de Moy Yat" }
-      julio-camacho: { nome: "Maestro Sénior Julio Camacho", resto: "Moy Jo Lei Ou, discípulo de Leo Imamura, 11.ª generación del Sistema Ving Tsun" }
-      thiago-silva: { nome: "Maestro Thiago Silva", resto: "Moy Chi Yau Si, discípulo de Julio Camacho" }
+      julio-camacho: { nome: "Maestro Sénior Julio Camacho", resto: "Moy Jo Lei Ou, discípulo de Leo Imamura" }
+      thiago-silva: { nome: "Maestro Thiago Silva", resto: "Moy Chi Yau Si, discípulo de Julio Camacho, 12.ª\u00a0generación del Sistema Ving Tsun" }
     transmissao:
       ipman-moyyat: { alt: "Ip Man y Moy Yat practicando juntos, foto antigua", legenda: "Ip Man y Moy Yat" }
       moyyat-imamura: { alt: "Moy Yat sentado y Leo Imamura de pie a su lado", legenda: "Moy Yat y Leo Imamura" }

@@ -126,7 +126,7 @@ espaco:
   # Moradas e mapa: comum.yaml. Um local sem texto aqui mostra só a morada.
   matosinhos:
     nome: "Our Atelier"
-    paragrafo: "The Atelier is a multi-arts space, dedicated to praising and preserving life. It is home to the botanical art of Thilia Sousa, with terrariums, kokedamas, bio-jewelry, vertical gardens, and preserved plants. It is also home to Master Thiago Silva’s art of living, through Ving Tsun Kung Fu and Philosophy."
+    paragrafo: "The Atelier is a multi-arts space, dedicated to praising and preserving life. It is home to Master Thiago Silva’s art of living, through Ving Tsun Kung Fu and Philosophy. It is also home to the botanical art of Thilia Sousa, with terrariums, kokedamas, bio-jewelry, vertical gardens, and preserved plants."
     ligacao: { nome: "Get to know Thilia’s botanical art", href: "https://thilia.pt/en/" }
   # Texto alternativo: descreve a cena, sem nomes.
   foto: { alt: "View of the Douro River between green slopes and houses, with an arch bridge in the distance", legenda: "The Douro, in Porto. Photo by Thiago Silva" }

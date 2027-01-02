@@ -126,7 +126,7 @@ espaco:
   # Moradas e mapa: comum.yaml. Um local sem texto aqui mostra só a morada.
   matosinhos:
     nome: "Nuestro Atelier"
-    paragrafo: "El Atelier es un espacio multiartístico, dedicado a alabar y a preservar la vida. Es la sede del arte botánico de Thilia Sousa, con terrarios, kokedamas, biojoyas, jardines verticales y plantas preservadas. Es también la sede del arte de vivir del Maestro Thiago Silva, por medio del Ving Tsun Kung Fu y de la Filosofía."
+    paragrafo: "El Atelier es un espacio multiartístico, dedicado a alabar y a preservar la vida. Es la sede del arte de vivir del Maestro Thiago Silva, por medio del Ving Tsun Kung Fu y de la Filosofía. Es también la sede del arte botánico de Thilia Sousa, con terrarios, kokedamas, biojoyas, jardines verticales y plantas preservadas."
     ligacao: { nome: "Conocer el arte botánico de Thilia", href: "https://thilia.pt" }
   # Texto alternativo: descreve a cena, sem nomes.
   foto: { alt: "Vista del río Duero entre laderas verdes y casas, con un puente en arco al fondo", legenda: "El Duero, en Oporto. Foto de Thiago Silva" }
